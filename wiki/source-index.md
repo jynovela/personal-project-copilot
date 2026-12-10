@@ -3,3 +3,5 @@
 Every source page, in the order it was added. Format:
 `- [[file-name]]: one-line summary`. Search this file with `grep`; don't
 read it whole. Every other page is listed in `index.md`.
+- [[2026-12-10-chat-project-list]]: Juan lists his seven personal projects; two are ongoing
+- [[2026-12-10-chat-about-me]]: Juan confirms he works alone on every project

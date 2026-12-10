@@ -5,3 +5,8 @@ Append-only. Newest entry at the bottom. Each entry starts with
 is `ingest`, `record`, `query`, `lint`, `search`, `sync` or a skill's
 name, as its workflow or skill says. Playbook changes go in
 `playbook/playbook-log.md`.
+
+## [2026-12-10] record | Juan works alone and owns every project
+- wiki/sources/2026-12-10-chat-project-list.md
+- wiki/sources/2026-12-10-chat-about-me.md
+- wiki/people/juan.md
