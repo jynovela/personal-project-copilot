@@ -27,7 +27,9 @@ None yet.
 
 ## How they like to get information
 
-- unknown
+- Recommendations with reasons (see [[2026-12-10-chat-how-i-work]])
+- Writing in the style of his write-like-juan skill (see [[2026-12-10-chat-how-i-work]])
+- Tools he uses: GitHub, Linear, Claude, Gmail, Hermes (see [[2026-12-10-chat-how-i-work]])
 
 ## Contradictions
 

@@ -15,3 +15,8 @@ name, as its workflow or skill says. Playbook changes go in
 - wiki/sources/2026-12-10-chat-stages-and-focus.md
 - wiki/overview.md
 - wiki/now.md
+
+## [2026-12-10] record | How Juan decides, writes and which tools he uses
+- wiki/sources/2026-12-10-chat-how-i-work.md
+- wiki/people/juan.md
+- wiki/ways-of-working.md
