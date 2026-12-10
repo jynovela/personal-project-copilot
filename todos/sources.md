@@ -12,7 +12,7 @@ status file. The skill reads only what is listed here.
 
 ## Product copilot
 
-- Repos: jynovela/product-copilot, jynovela/personal-project-copilot
+- Repos: jynovela/product-copilot
 - Tracker: none
 - Status files: none
 
@@ -45,3 +45,6 @@ status file. The skill reads only what is listed here.
 - Repos: jynovela/ia-automatizada-mexico
 - Tracker: none
 - Status files: jynovela/ia-automatizada-mexico wiki/topics/open-questions.md
+
+jynovela/personal-project-copilot is left out on purpose: Claude manages
+that repo and merges its own changes, so nothing there waits on Juan.
