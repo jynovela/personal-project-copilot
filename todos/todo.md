@@ -10,6 +10,7 @@ Updated 2026-12-10 from the sources in sources.md. Rewritten each run.
 ## This week
 
 - [Defensive driving] Review and merge the npm minor and patch updates, after main is green: open since 2026-12-07 ([PR 10](https://github.com/jynovela/defensive-driving-web-platform/pull/10))
+- [Social media] Review and merge the triage of 20 story cards, 19 ready and 1 parked: opened today ([PR 29](https://github.com/jynovela/Social-Media/pull/29))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Ask TDLR the 12 questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
@@ -21,12 +22,12 @@ Updated 2026-12-10 from the sources in sources.md. Rewritten each run.
 - [AI consulting] Decide who makes the test calls ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Choose whether a demo link or a screenshot or video goes first, to be tested ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [Defensive driving] Confirm the provisional rows in REGULATORY.md against the official text before launch (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
-- [Defensive driving] 25 stories sit in Todo in Linear for the build. Review the order when you next plan (Linear team Driving Course)
-- [Defensive driving] Delete the throwaway test issue DRI-123 (Linear DRI-123)
+- [Defensive driving] 21 stories sit in Todo in Linear for the build, so review the order when you next plan ([Linear team Driving Course](https://linear.app/driving-course))
+- [Defensive driving] Delete the throwaway test issue DRI-123 ([Linear DRI-123](https://linear.app/driving-course/issue/DRI-123))
 
 ## Cleared since last run
 
-None. This is the first run.
+None.
 
 ## Couldn't read
 
