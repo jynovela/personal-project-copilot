@@ -1,0 +1,418 @@
+# Playbook index
+
+Product management craft: books, essays, the topics they cover, and their core concepts. This is general knowledge, not evidence about your product. Evidence lives in `wiki/`. Format: `- [[file-name]]: one-line summary`.
+
+## Guides
+
+- [[reading-paths]]: which books to read for the question you have, from beginner to executive
+- [[newsletters-and-podcasts]]: a light listing of newsletters and podcasts
+
+## Topics
+
+- [[communication-and-storytelling]]: Writing, presenting and telling stories so that ideas land and people act.
+- [[decisions-and-data]]: Making good decisions under uncertainty and reading metrics without fooling yourself.
+- [[design-and-usability]]: Making products easy to understand and use, and testing that cheaply.
+- [[discovery-and-customer-insight]]: Finding out what customers need and which ideas are worth building, before building them.
+- [[goals-and-metrics]]: Choosing success metrics and writing goals and OKRs that describe outcomes, with targets, guardrails and honest scoring.
+- [[leadership-and-management]]: Managing people and teams, building culture, and leading as a product leader.
+- [[negotiation-feedback-and-relationships]]: Influencing without authority: negotiating, saying no, hard conversations, and feedback.
+- [[pm-career-and-skills]]: Getting into product management, learning the job, and growing a PM career.
+- [[positioning-and-go-to-market]]: How customers perceive the product, which segment to win first, and how to message it.
+- [[pricing-and-packaging]]: Setting price levels, choosing pricing models and value metrics, researching willingness to pay, and changing prices safely.
+- [[product-experimentation]]: Testing product ideas and changes: hypotheses, test types from fake doors to A/B tests, statistics, biases and what to do with results.
+- [[product-frameworks]]: Which PM framework to use for which job, how they combine, and where the sources about them disagree.
+- [[product-teams-and-operating-model]]: How product teams are set up, what PMs do, and how companies move from feature factories to product teams.
+- [[self-leadership-and-productivity]]: Managing yourself: inner critic, growth as a leader, and personal organization.
+- [[startups-and-business-building]]: Starting and growing a company or new product line: experiments, differentiation, funding and the founder's struggle.
+- [[strategy-and-innovation]]: Deciding where to play and how to win, and how markets and incumbents get disrupted.
+- [[technology-and-ai]]: Technical fluency for PMs, from how software works to AI's impact on products and strategy.
+- [[user-psychology-and-behavior]]: Why people choose, buy, adopt and keep using things, and how design and framing steer them.
+
+## Concepts
+
+- [[aarrr-pirate-metrics]]: Acquisition, activation, retention, referral, revenue: Dave McClure's funnel of startup metrics.
+- [[ab-testing]]: Randomly split users between a control and one or more variants and compare a pre-chosen metric; the workhorse of online experiments.
+- [[affordances-and-signifiers]]: Design that makes possible actions obvious and gives clear feedback.
+- [[agile-and-scrum]]: Deliver in short iterations with feedback; Scrum is the most common way to run it.
+- [[ansoff-matrix]]: Four growth options: sell more to current markets, new products, new markets, or both new.
+- [[atomic-unit]]: The smallest unit a product is built around, such as a tweet or a photo.
+- [[autonomy-mastery-purpose]]: The three drivers of intrinsic motivation for creative work.
+- [[balanced-scorecard]]: Kaplan and Norton's four perspectives: financial, customer, internal process, and learning and growth.
+- [[braintrust]]: Peers give candid notes on work in progress, without power to mandate changes.
+- [[brooks-law]]: Adding people to a late software project makes it later.
+- [[build-measure-learn]]: Ship a minimum viable product, measure what happens, learn, and repeat fast.
+- [[build-trap]]: Spot and escape the build trap, where success is measured by features shipped instead of value created; diagnose it with Perri's six questions and fix goals, rewards, safety and budgets.
+- [[bundling-and-loss-leaders]]: One price for several items, or one item sold at little margin to pull buyers to profitable ones.
+- [[business-model-canvas]]: Nine blocks on one page that describe how a business creates, delivers and captures value.
+- [[buy-a-feature]]: A game where customers spend play money on priced features, showing what they value most.
+- [[buying-center]]: Everyone involved in a B2B purchase: initiator, user, influencer, decision maker, buyer, approver and gatekeeper.
+- [[care-personally-challenge-directly]]: Care personally and challenge directly when giving feedback.
+- [[choice-architecture]]: How options are presented (defaults, number, order, comparisons) steers decisions.
+- [[circles-method]]: A structure for product design interview answers.
+- [[cohort-retention]]: Group users by when they started and track how many are still active over time; a flattening curve signals product-market fit.
+- [[commitment-and-advancement]]: End product and sales conversations with a concrete commitment or a clear no, so polite interest can't pass for validation.
+- [[committed-vs-aspirational-goals]]: Committed goals are expected to be hit in full; aspirational goals are expected to land near 70%. Label which one a goal is.
+- [[competition-based-pricing]]: Set price below, at or above rivals' prices; suits mature, commoditized markets and risks price wars.
+- [[concierge-and-wizard-of-oz]]: Deliver the value by hand before automating it; in a concierge test the customer knows, in a Wizard of Oz test they don't.
+- [[cost-of-delay]]: Put a value on what each week of waiting costs, and use it to order work.
+- [[cost-plus-pricing]]: Price = unit cost plus a markup; simple and common, but ignores demand and is a poor fit for software.
+- [[customer-benefits]]: Write customer needs as precise benefits ("reduce my audit risk"), test each in discovery interviews, and organize them with benefit ladders and needs hierarchies.
+- [[customer-development]]: Test business-model hypotheses with customers before scaling: discovery, validation, creation, company building.
+- [[customer-journey-map]]: A visual of every step a customer takes with your product, with what they do, think and feel at each.
+- [[customer-learning-process]]: Run customer conversations as a team routine: pick the three big questions, prep, take coded notes, review together, update beliefs.
+- [[customer-slicing]]: Split a broad segment into specific who-where pairs you can find and talk to, so customer feedback stops pointing in every direction.
+- [[daci-and-raci]]: Name who drives, who decides, who contributes and who is informed, so decisions don't stall.
+- [[decision-matrix]]: Score options against shared, weighted criteria, then run a sensitivity check; better at communicating than deciding.
+- [[decision-rules]]: Agree before discussing who decides and how you'll know it's decided: one person, consent, majority, consensus, or consensus with a fallback.
+- [[design-sprint]]: A five-day process to answer a big question with a prototype and five customer tests.
+- [[design-thinking]]: A human-centered way to solve problems: empathize, define, ideate, prototype, test.
+- [[dhm-model]]: How will the product delight customers in hard-to-copy, margin-enhancing ways?
+- [[disruptive-innovation]]: Simpler, cheaper products start in overlooked markets and move up to displace incumbents.
+- [[distanced-self-talk]]: Talk to yourself by name or as "you" to calm the inner critic and think clearly.
+- [[double-diamond]]: Discover, define, develop, deliver: diverge then converge on the problem, then on the solution.
+- [[dual-track-agile]]: Run discovery (what to build) and delivery (building it) in parallel, with the same team.
+- [[dynamic-pricing]]: Change price in real time with demand, time, stock or buyer; common in travel and ride-hailing, risky for trust.
+- [[eisenhower-matrix]]: Sort tasks by urgent and important: do, schedule, delegate or drop.
+- [[empowered-product-teams]]: Teams given problems to solve and held to outcomes, not handed features to build.
+- [[experiment-design-doc]]: A one-page plan written before the test: hypothesis, audience, variants, metrics, duration, decision rule and owner.
+- [[fake-door-test]]: A button, menu item or page for something that doesn't exist yet, to measure interest before building.
+- [[feedback-triggers]]: Truth, relationship and identity triggers block us from hearing feedback.
+- [[fermi-estimation]]: Break an unknowable number into guessable parts and multiply, for an order-of-magnitude answer in minutes.
+- [[finding-customer-conversations]]: Get customer conversations going: casual chats over formal meetings, warm intros over cold outreach, and a five-part ask when a meeting is needed.
+- [[finding-jobs]]: Find unmet jobs in five places (your own life, nonconsumption, workarounds, things people avoid, odd uses) and describe each like a short documentary.
+- [[first-principles-thinking]]: Break a problem down to what you know is true, then reason up from there instead of by analogy.
+- [[five-dysfunctions]]: Absence of trust, fear of conflict, lack of commitment, avoidance of accountability, inattention to results.
+- [[five-forces]]: Industry profit is shaped by rivalry, buyers, suppliers, substitutes and new entrants; advantage comes from being different.
+- [[five-whys]]: Ask why a problem happened, then why that happened, about five times, to reach a root cause.
+- [[fogg-behavior-model]]: A behavior happens when motivation, ability and a prompt come together at the same moment (B=MAP).
+- [[forces-of-progress]]: Explain why people switch or don't, with four forces (push, pull, habit, anxiety), and track both buying (Big Hire) and using (Little Hire).
+- [[foundation-sprint]]: A short sprint to agree on target customer, problem, differentiation and approach before building.
+- [[four-disciplines-of-execution]]: One wildly important goal, act on lead measures, keep a scoreboard, and hold a weekly cadence of accountability.
+- [[four-product-risks]]: Value, usability, feasibility and business viability: the risks to tackle before building.
+- [[freemium-and-free-trials]]: A free basic tier or a time-limited trial that converts to paid; sources disagree on whether freemium is pricing at all.
+- [[gist-planning]]: Goals, ideas, step-projects, tasks: Itamar Gilad's lighter alternative to detailed roadmaps.
+- [[go-to-market-motions]]: How a product is sold and reaches customers: product-led, sales-led, partner-led or a hybrid; match it to price and buying process.
+- [[goal-setting-theory]]: Locke and Latham: specific, challenging goals beat "do your best"; goals people think impossible backfire.
+- [[golden-circle]]: Communicate why, then how, then what.
+- [[good-better-best-pricing]]: Several packages at rising prices and feature sets; the outer tiers make the middle look like best value.
+- [[goodharts-law]]: When a measure becomes a target it stops being a good measure; design metrics expecting people to game them.
+- [[gtd-workflow]]: Capture, clarify, organize, reflect, engage: a trusted system for everything on your plate.
+- [[habit-design]]: Make good behaviors obvious, attractive, easy and satisfying.
+- [[heart-framework]]: Google's user-experience metrics: happiness, engagement, adoption, retention, task success.
+- [[hook-model]]: Trigger, action, variable reward, investment: the loop behind habit-forming products.
+- [[hypothesis-statement]]: A testable prediction written before the test: the change, the audience, the expected effect, the metric and the reason.
+- [[ice-scoring]]: A quick score of impact, confidence and ease for ranking growth experiments.
+- [[ideal-customer-profile]]: The company-level description of the high-fit subset of the market to target first, in objective, checkable terms.
+- [[immunity-map]]: A four-column map that reveals the hidden commitments blocking a change.
+- [[impact-mapping]]: Map a goal to the actors who can affect it, the behavior changes needed, and only then the deliverables.
+- [[innovation-data-fallacies]]: Three ways growing companies lose sight of the customer's job (active data, surface growth, conforming data) and how to guard against them.
+- [[integrating-around-the-job]]: Organize processes, metrics and decisions around the customer's job, so delivery stays consistent and teams can decide without being told.
+- [[interview-bad-data]]: Spot compliments, fluff and feature requests in customer conversations, and steer back to facts by deflecting, anchoring and digging.
+- [[invisible-asymptote]]: The hidden ceiling a product's growth will eventually hit.
+- [[issue-tree]]: Break a problem into mutually exclusive, collectively exhaustive possible causes, then test each with data.
+- [[job-spec]]: Turn a job into a design brief listing dimensions, tradeoffs, competitors and obstacles, then design the experiences of buying and using, not just features.
+- [[jobs-to-be-done]]: Define what customers hire a product for as progress in a specific circumstance, so you see the real competition and what to build.
+- [[jtbd-switch-interview]]: Interview recent switchers about the whole story from first thought to purchase and use, then storyboard it to find the job.
+- [[kano-model]]: Sort features by how they affect satisfaction: basic expectations, performance features and delighters.
+- [[kernel-of-good-strategy]]: Diagnosis, guiding policy and coherent actions: Rumelt's core of any real strategy.
+- [[keystone-conversation]]: A deliberate conversation at the start of a working relationship about how you'll work together.
+- [[kill-criteria]]: Signals set in advance that a bet isn't working, each tied to an action decided beforehand.
+- [[leading-and-lagging-indicators]]: Leading metrics move early and can be influenced now; lagging metrics confirm results later. Steer by the first, keep the second in view.
+- [[loonshots-and-franchises]]: Wild early ideas and proven businesses need separate homes, with leaders managing the transfer.
+- [[management-by-objectives]]: Drucker's 1954 method: managers agree annual objectives with each employee, cascading down; OKRs grew out of it.
+- [[managerial-leverage]]: A manager's output is the team's output; spend time where it multiplies.
+- [[metric-that-matters-most]]: After launch, pick the one AARRR metric with the best return right now (usually retention, then conversion, then acquisition) and improve it with Olsen's Lean Product Analytics Process.
+- [[metric-tree]]: Write the goal as a formula of its drivers, then break each driver down again, so you know which lever to pull.
+- [[mimetic-desire]]: People learn what to want by imitating others (models).
+- [[minimum-viable-product]]: The smallest thing you can build to test a key assumption and learn, not just a small first release.
+- [[moderated-user-testing]]: Test a prototype or product one person at a time, in waves of five to eight target customers: recruit with a screener, run a one-hour discovery-feedback-wrap-up session, and track issues and ratings across waves.
+- [[mom-test-interviews]]: Ask about people's real past behavior, never their opinion of your idea, so the answers can't flatter you.
+- [[moscow-method]]: Sort the scope of a release or timebox into must, should, could and won't have this time.
+- [[mvp-feature-set]]: Choose an MVP candidate: brainstorm features per benefit, write them as user stories, break them into small chunks, rank by value over effort, and pick the chunks that make the product viable and different.
+- [[mvp-test-matrix]]: Choose how to test an MVP from a 2x2 of product versus marketing and qualitative versus quantitative tests, from five-second tests and landing pages to clickable mockups, concierge MVPs and fake doors.
+- [[net-promoter-score]]: Ask how likely people are to recommend you on 0 to 10; promoters minus detractors gives a score from −100 to +100.
+- [[north-star-framework]]: One metric that best captures the value customers get, plus the input metrics teams can move to drive it.
+- [[okrs]]: A goal (objective) plus a few measurable results that show progress toward it.
+- [[one-on-ones]]: Regular, report-driven meetings between a manager and each team member.
+- [[one-way-and-two-way-doors]]: Type 1 decisions are irreversible and need care; Type 2 are reversible and should be made fast.
+- [[ooda-loop]]: Observe, orient, decide, act, and repeat; for fast-moving situations such as outages or launch backlash.
+- [[opportunity-canvas]]: One page per opportunity: problem, users affected and how many, alternatives, strategic fit, impact, effort, confidence and what would change your mind.
+- [[opportunity-scoring]]: Rank customer needs by how important they are and how poorly they are served today, using Olsen's importance versus satisfaction quadrants and value formulas or Ulwick's opportunity score.
+- [[opportunity-solution-tree]]: A visual map from a desired outcome to customer opportunities, solutions and assumption tests.
+- [[outcomes-over-outputs]]: Goals describe a change in user or business behaviour, not the feature you will ship; keep the work separate from the measure.
+- [[ownership-mindset]]: Leaders own every outcome in their world, including failures.
+- [[peeking-and-sequential-testing]]: Checking results early and stopping on a good number inflates false wins, unless you chose a sequential method upfront.
+- [[penetration-pricing]]: Enter low to win share fast and raise prices later; needs tight cost control and attracts fickle buyers.
+- [[persuasion-principles]]: Reciprocity, commitment, social proof, liking, authority, scarcity and unity: why people say yes.
+- [[playing-to-win]]: A.G. Lafley and Roger Martin's core strategy choices: which segments, uses, channels and places you serve and exclude, and why you'll win there.
+- [[pm-archetypes]]: Person-based patterns of PM strengths (growth, UX-inclined, technician, white-spacer and others) used to match people to work.
+- [[pm-career-ladder]]: The levels of a PM career, from associate PM to CPO, and the split between the people-manager and individual-contributor tracks.
+- [[positioning-in-the-mind]]: Owning a clear, distinct place in the customer's mind relative to alternatives.
+- [[positive-no]]: Yes! No. Yes?: protect your interests, say no clearly, offer an alternative.
+- [[premium-and-economy-pricing]]: Charge more than rivals on brand and quality, or less by design at scale; Kotler's price-quality matrix maps the four positions.
+- [[premortem]]: Imagine the project failed, then explain why, before you start.
+- [[pretotyping]]: Cheap tests of demand before building: landing pages, fake doors, pre-orders, letters of intent and others.
+- [[price-skimming]]: Launch high for early adopters, then lower in steps to reach price-sensitive buyers.
+- [[pricing-models]]: The format the customer pays in: flat, per seat, usage, tiered, feature-based, freemium, hybrid or outcome-based.
+- [[primary-secondary-guardrail-metrics]]: Judge a feature or test by one value metric, explain it with usage metrics, and protect what must not break with guardrails.
+- [[principled-negotiation]]: Negotiate on interests, invent options, use objective criteria, and know your best alternative.
+- [[problem-awareness-ladder]]: Steve Blank's ladder from latent to urgent problems; how people act on a problem matters more than how much it hurts.
+- [[problem-statement]]: A short, evidence-based description of who has a problem, what it is and why it matters, without naming a solution.
+- [[problem-vs-solution-space]]: Keep customer needs (problem space, the "what") apart from designs and products (solution space, the "how"), and use solution-space feedback to learn about the problem.
+- [[product-kata]]: Reach an outcome goal with Perri's Product Kata: six questions from goal to learning, then problem exploration, build-to-learn solution experiments with a pass-or-fail ask, and building until the goal is met.
+- [[product-life-cycle]]: Products move through introduction, growth, maturity and decline, and each stage needs a different strategy.
+- [[product-market-fit-measures]]: Tell whether you have product-market fit: pick research methods with Rohrer's attitudinal-behavioral grid, then use the Sean Ellis 40 percent test, NPS trends and, above all, the three parameters of the retention curve.
+- [[product-market-fit-pyramid]]: Five layers of product-market fit (target customer, underserved needs, value proposition, feature set, UX), the six-step process that climbs them, and how to iterate or pivot.
+- [[product-operating-model]]: The way strong product companies decide, discover and deliver, as opposed to project-based IT.
+- [[product-operations]]: A function that makes product teams more effective through data, tools, processes and customer insight.
+- [[product-strategy-canvas]]: Melissa Perri's vision, challenge, target condition and current state, built on Toyota Kata; teams experiment toward the target.
+- [[product-trio]]: PM, designer and tech lead doing discovery together.
+- [[product-vision-board]]: Roman Pichler's one-page strategy: a vision on top, then target group, needs, product (standout features) and business goals.
+- [[prune-the-product-tree]]: A workshop game where customers place feature ideas on a drawn tree to show where to grow the product.
+- [[psychological-pricing]]: Charm prices, anchors, decoys, strikethrough prices and daily framing change how a price feels without changing it.
+- [[rapid-decision-roles]]: Bain's five roles for a major decision: Recommend, Agree, Perform, Input, Decide; one Decider, never a committee.
+- [[reactive-vs-creative-leadership]]: Leading from fear and defensiveness versus from purpose, curiosity and responsibility.
+- [[resulting]]: Judging a decision by its outcome instead of by the decision process.
+- [[rice-scoring]]: Score ideas by reach x impact x confidence / effort to rank them against one goal.
+- [[rider-elephant-path]]: To change behavior, direct the rational rider, motivate the emotional elephant and shape the path.
+- [[rollout-waves]]: Internal alpha, private beta, limited release to one segment, general availability, then follow-up campaigns, each with its own decision point.
+- [[sample-size-and-power]]: Decide before launch how big an effect you need to detect, with what confidence and power, and so how many users and days.
+- [[seven-powers]]: Hamilton Helmer's seven durable advantages: network effects, scale economies, switching costs, counter-positioning, cornered resource, branding, process power.
+- [[smart-goals]]: Specific, Measurable, Achievable, Relevant, Time-bound: a filter for a drafted goal, not a way to find the right one.
+- [[spade-framework]]: Gokul Rajaram's frame for hard, fast decisions: Setting, People, Alternatives, Decide, Explain.
+- [[spotify-model]]: Spotify's 2012 picture of autonomous squads grouped into tribes, with chapters and guilds across them.
+- [[stage-gate]]: Split development into stages with go/kill decision gates between them, to control risk on costly products.
+- [[staged-rollout]]: Release to 1 to 5% first, watch errors and key events, then ramp up or roll back; feature flags separate deploy from release.
+- [[statistical-traps]]: Common ways numbers mislead: biased samples, chosen averages, misleading charts, false causation.
+- [[sticky-ideas-success]]: Ideas stick when Simple, Unexpected, Concrete, Credible, Emotional, and told as Stories.
+- [[story-map]]: Lay out the user's journey as a backbone of activities with stories beneath, then slice releases.
+- [[strategy-deployment]]: Turn company strategy into direction teams can act on: close Perri's knowledge, alignment and effects gaps by cascading vision, strategic intents, product initiatives and options, reviewed on a fixed cadence.
+- [[swot-analysis]]: List strengths, weaknesses, opportunities and threats to assess a move.
+- [[system-1-and-system-2]]: Fast, intuitive thinking versus slow, deliberate thinking, and the biases that come from the first.
+- [[tactical-empathy]]: Understand and name the other side's feelings to move a negotiation forward.
+- [[tam-sam-som]]: Total, serviceable and obtainable market; build the numbers bottom-up and let SOM, not TAM, drive resources.
+- [[target-customer-and-personas]]: Define the target customer by segment (demographic, psychographic, behavioral, needs-based), separate users from buyers, and capture it in a one-page persona you keep revising.
+- [[team-topologies-model]]: Four team types, three interaction modes, and team design around cognitive load and Conway's law.
+- [[technology-adoption-lifecycle]]: Adoption moves from innovators to laggards, with a chasm between early adopters and the early majority.
+- [[theory-of-constraints]]: A system's output is limited by its bottleneck; improve the bottleneck first.
+- [[three-conversations]]: Every difficult conversation is about what happened, feelings, and identity.
+- [[unit-economics]]: What it costs to win a customer, what the customer is worth, and how long it takes to earn the cost back.
+- [[ux-design-iceberg]]: Design a UX bottom up through four layers (conceptual design, information architecture, interaction design, visual design), aiming for usability and delight, with Olsen's Law and core layout principles.
+- [[value-based-pricing]]: Price on the value the customer gets, not on your cost; called the default for B2B SaaS by most software sources.
+- [[value-metric]]: The unit you charge by (seats, contacts, usage); a good one grows with the value the customer gets.
+- [[value-proposition-canvas]]: Match a customer profile (jobs, pains, gains) to a value map (products, pain relievers, gain creators).
+- [[value-proposition-grid]]: A table of must-haves, performance benefits and delighters scored for you and each competitor, now and later, that states where you'll win and what you'll leave alone.
+- [[value-stick]]: Felix Oberholzer-Gee's model: willingness to pay, price, cost and willingness to sell; create value by stretching the stick, not only by moving price.
+- [[value-vs-effort-matrix]]: A 2x2 of value against effort to spot quick wins and drop low-value, high-effort work.
+- [[vanity-metrics]]: Numbers that look impressive but don't inform decisions or tie to goals, such as page views, likes and total signups.
+- [[vroom-yetton-jago]]: Answer seven yes/no questions to choose how to decide for a team: autocratic, consultative or collaborative.
+- [[weighted-scoring]]: Score each idea against several weighted criteria, such as revenue, strategic fit and effort, and rank by total.
+- [[willingness-to-pay-research]]: Van Westendorp, Gabor-Granger, conjoint, A/B tests and elasticity: ways to learn what customers will pay.
+- [[working-backwards-pr-faq]]: Start a product by writing the press release and FAQ from the customer's point of view.
+- [[wrap-decision-process]]: Widen options, Reality-test assumptions, Attain distance, Prepare to be wrong.
+
+## Books
+
+- [[100-things-every-designer-needs-to-know-about-people]]: 100 Things Every Designer Needs to Know About People by Susan Weinschenk. Psychology facts with design implications.
+- [[alchemy]]: Alchemy by Rory Sutherland. Value is often psychological: small changes in perception can beat costly logical fixes.
+- [[amp-it-up]]: Amp It Up by Frank Slootman. Raise standards, increase urgency and sharpen focus to lift company performance.
+- [[an-elegant-puzzle]]: An Elegant Puzzle by Will Larson. Engineering management as systems; helps PMs work with EMs.
+- [[are-your-lights-on]]: Are Your Lights On? How to Figure Out What the Problem Really Is by Donald C. Gause and Gerald M. Weinberg. A short, playful book on defining the problem before solving it.
+- [[artificial-intelligence-a-modern-approach]]: Artificial Intelligence by Stuart Russell and Peter Norvig. The standard AI textbook.
+- [[atomic-habits]]: Atomic Habits by James Clear. Small habits compound; design systems that make good habits easy.
+- [[badass-making-users-awesome]]: Badass by Kathy Sierra. Build products that make users better at what they care about.
+- [[be-the-unicorn]]: Be the Unicorn by William Vanderbloemen. Not summarized here; listed as habits of exceptional leaders, each tied to data and practical steps.
+- [[build]]: Build by Tony Fadell. Lessons from the creator of the iPod and founder of Nest, including the failures along the way.
+- [[building-products-for-the-enterprise]]: Building Products for the Enterprise by Blair Reeves and Benjamin Gaines. How product management differs for enterprise software.
+- [[chatter]]: Chatter by Ethan Kross. Many product leaders fight a harsh inner critic that feeds imposter feelings.
+- [[click]]: Click by Jake Knapp and John Zeratsky. From the authors of Sprint.
+- [[competing-against-luck]]: Competing Against Luck by Clayton Christensen, Taddy Hall, Karen Dillon and David Duncan. Jobs to Be Done theory, from finding a job to building the company around it.
+- [[competing-in-the-age-of-ai]]: Competing in the Age of AI by Marco Iansiti and Karim R. Lakhani. How AI-driven operating models change strategy and competition.
+- [[competing-on-analytics]]: Competing on Analytics by Thomas H. Davenport and Jeanne G. Harris. Making analytics a source of competitive advantage.
+- [[continuous-discovery-habits]]: Continuous Discovery Habits by Teresa Torres (top pick). Torres is among the best at helping teams build what customers want.
+- [[cracking-the-pm-career]]: Cracking the PM Career by Jackie Bavaro and Gayle Laakmann McDowell. The skills and career moves to grow as a PM, from first role to leadership.
+- [[cracking-the-pm-interview]]: Cracking the PM Interview by Gayle Laakmann McDowell and Jackie Bavaro. How to land a PM job: the role at different companies, resumes and the main interview question types.
+- [[creativity-inc]]: Creativity, Inc. by Ed Catmull with Amy Wallace. Pixar's successes and failures as lessons for leading creative teams, and a practical companion to Ken's 10x Not 10% essay.
+- [[crossing-the-chasm]]: Crossing the Chasm by Geoffrey A. Moore. The classic technology marketing book, and the first to look closely at the role of early adopters.
+- [[dare-to-lead]]: Dare to Lead by Brené Brown. Leadership through vulnerability, values, trust and clear communication.
+- [[decisive]]: Decisive by Chip Heath and Dan Heath. The WRAP process for better decisions.
+- [[decode-and-conquer]]: Decode and Conquer by Lewis C. Lin. Frameworks for PM interview questions, including the CIRCLES method for product design.
+- [[deep-learning]]: Deep Learning by Ian Goodfellow, Yoshua Bengio and Aaron Courville. The technical deep learning textbook.
+- [[deploy-empathy]]: Deploy Empathy by Michele Hansen. A practical guide to customer interviews, with scripts and examples.
+- [[design-as-art]]: Design as Art by Bruno Munari. An Italian designer's short essays on designing everyday objects with clarity and purpose.
+- [[design-sprint-banfield-lombardo]]: Design Sprint by Richard Banfield, C. Todd Lombardo and Trace Wax. Not summarized here; listed as a practical guide to running design sprints to prototype and test a digital product idea within a week.
+- [[designing-products-people-love]]: Designing Products People Love by Scott Hurff. Not summarized here; listed as lessons from product designers on finding and interpreting customer pain and using it to guide product creation.
+- [[designing-with-data]]: Designing with Data by Rochelle King, Elizabeth F. Churchill and Caitlin Tan. Using A/B tests and data to inform design decisions.
+- [[difficult-conversations]]: Difficult Conversations by Douglas Stone, Bruce Patton and Sheila Heen. The best-selling Harvard Negotiation Project guide to hard conversations.
+- [[dont-make-me-think]]: Don't Make Me Think by Steve Krug. A light, fun book on user interface design, full of lessons for PMs.
+- [[drive]]: Drive by Daniel H. Pink. Motivation for creative work comes from autonomy, mastery and purpose.
+- [[empowered]]: Empowered by Marty Cagan with Chris Jones (top pick). The sequel to Inspired.
+- [[envisioning-information]]: Envisioning Information by Edward R. Tufte. Displaying complex information clearly.
+- [[escaping-the-build-trap]]: Escaping the Build Trap by Melissa Perri. Stop measuring success by features shipped: define the PM role, deploy strategy as outcome goals at every level, and run the Product Kata to reach them.
+- [[extreme-ownership]]: Extreme Ownership by Jocko Willink and Leif Babin. Leaders own everything in their world: lessons from Navy SEAL combat.
+- [[freakonomics]]: Freakonomics by Steven D. Levitt and Stephen J. Dubner. Hidden incentives and data that overturn conventional wisdom.
+- [[game-thinking]]: Game Thinking by Amy Jo Kim. Using game design techniques to build engaging products and superfans.
+- [[getting-things-done]]: Getting Things Done by David Allen. PMs juggle hundreds of priorities.
+- [[getting-to-yes]]: Getting to Yes by Roger Fisher and William Ury. PMs must be strong negotiators, and this classic is the best guide to negotiation.
+- [[good-strategy-bad-strategy]]: Good Strategy Bad Strategy by Richard Rumelt. Good strategy is a diagnosis, a guiding policy and coherent actions; most "strategy" is goals and fluff.
+- [[hbrs-10-must-reads-on-managing-for-performance]]: HBR's 10 Must Reads on Managing for Performance by Harvard Business Review. Not summarized here; listed as a collection of Harvard Business Review articles on performance management and high-performing teams.
+- [[high-output-management]]: High Output Management by Andrew S. Grove (top pick). It only gets better with age.
+- [[hook-point]]: Hook Point by Brendan Kane. How to grab attention in the first few seconds of content and messaging.
+- [[hooked]]: Hooked by Nir Eyal. The Hook Model for building habit-forming products.
+- [[how-designers-think]]: How Designers Think by Bryan Lawson. Not summarized here; listed as research-based observations of how designers work, arguing that everyone designs and can learn to design better.
+- [[how-to-lie-with-statistics]]: How to Lie with Statistics by Darrell Huff. Being metrics-driven needs a base in statistics.
+- [[how-to-work-with-almost-anyone]]: How to Work with (Almost) Anyone by Michael Bungay Stanier. Ken's favorite guide to starting a working relationship well, through an initial keystone conversation that keeps it healthy.
+- [[immunity-to-change]]: Immunity to Change by Robert Kegan and Lisa Laskow Lahey. Kegan's adult development theory underpins Ken's coaching.
+- [[in-the-plex]]: In the Plex by Steven Levy. Written with unusual access to Google, it is in Ken's view an accurate picture of how the company and its PMs work.
+- [[influence]]: Influence by Robert B. Cialdini. Why people say yes: the core principles of persuasion.
+- [[insight-out]]: Insight Out by Tina Seelig. A Stanford view of how imagination becomes creativity, innovation and entrepreneurship.
+- [[inspired]]: Inspired by Marty Cagan (top pick). If you could read only one product management book, Ken says this is it.
+- [[interviewing-users]]: Interviewing Users by Steve Portigal. Techniques for user interviews that uncover real insight.
+- [[intuition-pumps-and-other-tools-for-thinking]]: Intuition Pumps and Other Tools for Thinking by Daniel C. Dennett. A philosopher's toolkit of thought experiments and thinking tools.
+- [[just-enough-research]]: Just Enough Research by Erika Hall. Practical, right-sized research for product teams.
+- [[leaders-eat-last]]: Leaders Eat Last by Simon Sinek. Leaders build trust by making teams feel safe.
+- [[lean-customer-development]]: Lean Customer Development by Cindy Alvarez. Customer development interviews to validate ideas before building.
+- [[lean-ux]]: Lean UX by Jeff Gothelf and Josh Seiden. Hypothesis-driven, collaborative UX inside agile teams.
+- [[lean-vs-agile-vs-design-thinking]]: Lean vs Agile vs Design Thinking by Jeff Gothelf. Combining lean, agile and design thinking around outcomes.
+- [[listen-like-you-mean-it]]: Listen Like You Mean It by Ximena Vengoechea. Listening is a core PM skill.
+- [[loonshots]]: Loonshots by Safi Bahcall. Organizations need separate homes for wild ideas (loonshots) and proven businesses (franchises).
+- [[loved]]: Loved by Martina Lauchengco. Product marketing for tech: positioning, storytelling, go-to-market and sales enablement.
+- [[made-to-stick]]: Made to Stick by Chip Heath and Dan Heath. The modern classic on why some ideas thrive and others die, and how to improve yours.
+- [[mastering-leadership]]: Mastering Leadership by Robert J. Anderson and William A. Adams. A developmental path for leaders with a stage model of leadership.
+- [[measure-what-matters]]: Measure What Matters by John Doerr. How to set and run OKRs.
+- [[my-product-management-toolkit]]: My Product Management Toolkit by Marc Abraham. A practitioner's collection of tools and techniques for everyday PM work.
+- [[never-split-the-difference]]: Never Split the Difference by Chris Voss with Tahl Raz. A former FBI hostage negotiator's techniques built on tactical empathy.
+- [[nudge]]: Nudge by Richard H. Thaler and Cass R. Sunstein. How the design of choices (choice architecture) steers decisions without removing options.
+- [[obvious-adams]]: Obvious Adams by Robert R. Updegraff. A 1916 parable: success often comes from seeing and doing the obvious thing others overlook.
+- [[obviously-awesome]]: Obviously Awesome by April Dunford. A step-by-step process to position a product so customers get why it matters.
+- [[on-grand-strategy]]: On Grand Strategy by John Lewis Gaddis. Strategy as aligning unlimited aspirations with limited capabilities, from history's leaders.
+- [[on-writing]]: On Writing by Stephen King. PMs need to write well, and this is how to learn from a master of the craft.
+- [[org-design-for-design-orgs]]: Org Design for Design Orgs by Peter Merholz and Kristin Skinner. How to structure and lead design teams.
+- [[pencil-me-in]]: Pencil Me In by Christina Wodtke. Sketching as a business thinking tool.
+- [[positioning]]: Positioning by Al Ries and Jack Trout. The classic marketing book and one of the first about positioning a product in the customer's mind.
+- [[predictably-irrational]]: Predictably Irrational by Dan Ariely. Experiments showing people make systematic, predictable errors in decisions.
+- [[principles-of-product-management]]: Principles of Product Management by Peter Yang. A concise primer on the PM role.
+- [[product-analytics-for-dummies]]: Product Analytics for Dummies by Amplitude with Wiley. Not summarized here; listed as an introduction to product analytics: experimentation, behavioral targeting, product-led growth and personalization.
+- [[product-leadership]]: Product Leadership by Richard Banfield, Martin Eriksson and Nate Walkingshaw (top pick). Ken wrote the foreword.
+- [[product-management-in-practice]]: Product Management in Practice by Matt LeMay (top pick). Practical, real-world PM advice, focused on communication, organization, research and execution.
+- [[product-roadmaps-relaunched]]: Product Roadmaps Relaunched by C. Todd Lombardo, Bruce McCarthy, Evan Ryan and Michael Connors. Theme- and outcome-based roadmaps that set direction under uncertainty.
+- [[radical-candor]]: Radical Candor by Kim Scott. Care personally and challenge directly: a framework for feedback and management.
+- [[radical-focus]]: Radical Focus by Christina Wodtke. OKRs with a weekly cadence, told as a startup fable.
+- [[range]]: Range by David Epstein. Breadth and late specialization often beat early specialization in complex fields.
+- [[scaling-people]]: Scaling People by Claire Hughes Johnson. From a former senior leader at Google and Stripe: a practical, inspiring leadership guide for any level.
+- [[shoe-dog]]: Shoe Dog by Phil Knight. Phil Knight's story of building Nike from a car-trunk importer, through near-constant cash crises.
+- [[sprint]]: Sprint by Jake Knapp, John Zeratsky and Braden Kowitz. From Ken's former GV partners: how to cut through noise, pick a problem and test a solution in one week.
+- [[start-with-why]]: Start With Why by Simon Sinek. Inspire by starting with purpose (why) before how and what.
+- [[strategize]]: Strategize by Roman Pichler. Practical product vision, strategy and roadmap practices.
+- [[strong-product-people]]: Strong Product People by Petra Wille. For product leaders coaching PMs and for early-career PMs: the essentials of the job and a plan for growth.
+- [[superintelligence]]: Superintelligence by Nick Bostrom. Risks and strategy around superintelligent AI.
+- [[swipe-to-unlock]]: Swipe to Unlock by Neel Mehta, Aditya Agashe and Parth Detroja. Technology and business strategy explained for PMs and other non-engineers.
+- [[switch]]: Switch by Chip Heath and Dan Heath. Change happens when you direct the rational rider, motivate the emotional elephant and shape the path.
+- [[team-of-rivals]]: Team of Rivals by Doris Kearns Goodwin. Lincoln brought his rivals into his cabinet and turned them into advisors.
+- [[team-of-teams]]: Team of Teams by General Stanley McChrystal with Tantum Collins, David Silverman and Chris Fussell. Complex environments need networks of teams with shared consciousness and empowered execution.
+- [[team-topologies]]: Team Topologies by Matthew Skelton and Manuel Pais. Team types and interaction modes for fast flow; essential for platform PMs.
+- [[tech-simplified-for-pms-and-entrepreneurs]]: Tech Simplified for PMs and Entrepreneurs by Deepak Singh. Not summarized here; listed as an introduction to technology concepts for non-technical PMs and entrepreneurs.
+- [[thanks-for-the-feedback]]: Thanks for the Feedback by Douglas Stone and Sheila Heen. PMs must give and take feedback candidly and kindly.
+- [[the-15-commitments-of-conscious-leadership]]: The 15 Commitments of Conscious Leadership by Jim Dethmer, Diana Chapman and Kaley Warner Klemp (top pick). The book that changed Ken most as a leader and person.
+- [[the-art-of-doing-science-and-engineering]]: The Art of Doing Science and Engineering by Richard W. Hamming. Hamming on learning to learn and doing important technical work.
+- [[the-art-of-gathering]]: The Art of Gathering by Priya Parker. Design meetings and gatherings around a specific, disputable purpose.
+- [[the-captain-class]]: The Captain Class by Sam Walker. The founding editor of the Wall Street Journal's sports section studies the captains of history's best sports teams.
+- [[the-design-of-everyday-things]]: The Design of Everyday Things by Don Norman. A design classic.
+- [[the-effective-executive]]: The Effective Executive by Peter F. Drucker. Drucker on getting the right things done.
+- [[the-entrepreneurs-guide-to-customer-development]]: The Entrepreneur's Guide to Customer Development by Brant Cooper and Patrick Vlaskovits. An accessible introduction to customer development.
+- [[the-five-dysfunctions-of-a-team]]: The Five Dysfunctions of a Team by Patrick Lencioni. A leadership fable about the five things that break teams.
+- [[the-goal]]: The Goal by Eliyahu M. Goldratt and Jeff Cox. Theory of Constraints: find and fix the bottleneck.
+- [[the-hard-thing-about-hard-things]]: The Hard Thing About Hard Things by Ben Horowitz. Candid lessons on running a company through crises, with no easy answers.
+- [[the-infinite-game]]: The Infinite Game by Simon Sinek. Business is an infinite game: aim to keep playing, not to "win".
+- [[the-innovators-dilemma]]: The Innovator's Dilemma by Clayton M. Christensen (top pick). To Ken, the most important business and product book of the past fifty years.
+- [[the-insights-driven-product-manager]]: The Insights Driven Product Manager by Corinna Stukan. Not summarized here; listed as a guide to choosing which data, metrics and qualitative or quantitative inputs to use for product decisions.
+- [[the-lean-entrepreneur]]: The Lean Entrepreneur by Brant Cooper and Patrick Vlaskovits. Lean startup methods for building products and disrupting markets.
+- [[the-lean-product-playbook]]: The Lean Product Playbook by Dan Olsen. A step-by-step process for reaching product-market fit, from target customer and underserved needs to MVP tests, user testing and analytics.
+- [[the-lean-startup]]: The Lean Startup by Eric Ries. Build, measure, learn: test assumptions with minimum viable products and validated learning.
+- [[the-making-of-a-manager]]: The Making of a Manager by Julie Zhuo. A practical guide for new managers from a former Facebook design leader.
+- [[the-mom-test]]: The Mom Test by Rob Fitzpatrick. How to talk to customers so the answers are facts and commitments, not polite lies.
+- [[the-mythical-man-month]]: The Mythical Man-Month by Frederick P. Brooks Jr. (top pick). Ken's one computer science pick.
+- [[the-paradox-of-choice]]: The Paradox of Choice by Barry Schwartz. Too many options can paralyze people and leave them less satisfied.
+- [[the-power-of-a-positive-no]]: The Power of a Positive No by William Ury. Saying no gracefully and firmly is one of a PM's most important skills, and this is the classic guide.
+- [[the-practitioners-guide-to-product-management]]: The Practitioner's Guide to Product Management by Jock Busuttil. Not summarized here; listed as a guide to the field of product management through candid stories and real-world experience.
+- [[the-product-book]]: The Product Book by Carlos Gonzalez de Villaumbrosia and Josh Anon. An introductory guide to the whole PM role.
+- [[the-product-manager-interview]]: The Product Manager Interview by Lewis C. Lin. Not summarized here; listed as a collection of real PM interview questions with suggested answers.
+- [[the-psychology-of-money]]: The Psychology of Money by Morgan Housel. How behavior, not intelligence, drives financial outcomes.
+- [[the-science-of-storytelling]]: The Science of Storytelling by Will Storr. Ken is often asked how to become a better storyteller.
+- [[the-secret-product-manager-handbook]]: The Secret Product Manager Handbook by Nils Davis. Not summarized here; listed as answers to common questions about what product management is, focused on solving customer problems and bringing solutions to market.
+- [[the-secrets-of-consulting]]: The Secrets of Consulting by Gerald M. Weinberg. Witty laws and advice on giving and getting advice and influencing others.
+- [[the-startup-owners-manual]]: The Startup Owner's Manual by Steve Blank and Bob Dorf. Steve Blank's step-by-step customer development guide.
+- [[the-team-that-managed-itself]]: The Team That Managed Itself by Christina Wodtke. A fable about building a self-managing team.
+- [[thinking-fast-and-slow]]: Thinking, Fast and Slow by Daniel Kahneman. When does the fast, instinctive brain decide before the analytical one weighs in? One of the most important psychology books ever written.
+- [[thinking-in-bets]]: Thinking in Bets by Annie Duke. PMs make many decisions daily with incomplete information.
+- [[transformed]]: Transformed by Marty Cagan with Lea Hickman, Chris Jones, Christian Idiodi and John Moore. The third book in Cagan's trilogy: moving a company from project to product culture.
+- [[understanding-michael-porter]]: Understanding Michael Porter by Joan Magretta. A clear guide to Porter's ideas: five forces, competitive advantage, trade-offs and fit.
+- [[user-story-mapping]]: User Story Mapping by Jeff Patton. Map the user's journey to build shared understanding and slice releases.
+- [[ux-research]]: UX Research by Brad Nunnally and David Farkas. Not summarized here; listed as a quick reference guide to common UX research methods and language.
+- [[value-proposition-design]]: Value Proposition Design by Alexander Osterwalder, Yves Pigneur, Greg Bernarda and Alan Smith. The Value Proposition Canvas for designing and testing what customers want.
+- [[venture-deals]]: Venture Deals by Brad Feld and Jason Mendelson. How venture financing works: term sheets, economics and control.
+- [[wanting]]: Wanting by Luke Burgis. We want what others want: René Girard's mimetic theory applied to life and business.
+- [[what-you-do-is-who-you-are]]: What You Do Is Who You Are by Ben Horowitz. Culture is what people do, not what the values poster says.
+- [[what-your-customer-wants-and-cant-tell-you]]: What Your Customer Wants and Can't Tell You by Melina Palmer. Not summarized here; listed as a book on hidden customer motivations.
+- [[work-rules]]: Work Rules! by Laszlo Bock. How Google's people team reinvented HR, and a good overview of Google's culture, hiring and decision-making.
+- [[working-backwards]]: Working Backwards by Colin Bryar and Bill Carr. Amazon's mechanisms: PR/FAQs, six-page narratives, single-threaded leaders, bar raisers and input metrics.
+- [[yes-to-the-mess]]: Yes to the Mess by Frank J. Barrett. Jazz is messy and risky every night.
+- [[zero-to-one]]: Zero to One by Peter Thiel with Blake Masters. Create something new (0 to 1) rather than copy (1 to n), and aim for a defensible monopoly.
+
+## Essays
+
+- [[a-dozen-lessons-on-growth]]: A Dozen Lessons on Growth by Tren Griffin. Investor and operator lessons on how products and companies grow.
+- [[do-things-that-dont-scale]]: Do Things That Don't Scale by Paul Graham. Early on, do unscalable things by hand to get and delight your first users.
+- [[how-to-get-into-product-management]]: How to Get Into Product Management (And Thrive) by Lenny Rachitsky. Why to become a PM (or not), the paths in, and the skills to build.
+- [[invisible-asymptotes]]: Invisible Asymptotes by Eugene Wei. Every product has a hidden ceiling on growth; find it early.
+- [[keep-the-consumer-dissatisfied]]: Keep the Consumer Dissatisfied by Charles F. Kettering. A 1929 essay arguing that constant product improvement drives progress and demand.
+- [[leading-cross-functional-teams]]: Leading Cross-Functional Teams by Ken Norton. How PMs lead teams they have no authority over.
+- [[product-management-start-here]]: Product Management by Marty Cagan. Cagan's index of his core articles for new product managers.
+- [[we-dont-sell-saddles-here]]: We Don't Sell Saddles Here by Stewart Butterfield. Sell the outcome customers want, not the product: Slack sells better teamwork, not chat.
+- [[whats-the-atomic-unit-of-your-product]]: Feature Friday by Fred Wilson. Identify the smallest unit of your product, like a tweet or photo, and make it great.
+- [[why-the-heck-cant-we-change-our-product]]: Why the Heck Can't We Change Our Product? by Steven Sinofsky. The tension between changing a product and not disrupting existing users.
+
+## Sources
+
+The reading lists, articles and book files the playbook was built from.
+
+- [[2026-11-20-juan-pm-frameworks-list]]: The user's list of 16 PM frameworks in four groups, with links to the articles it drew on.
+- [[product-development-process-guide]]: A work-management vendor's guide to a six-stage product development process, plus Agile, Stage-Gate and Lean.
+- [[2024-09-09-product-school-8-pm-frameworks]]: Product School's tour of 8 frameworks with company examples: Lean Startup, Agile, CIRCLES, JTBD, Design Thinking, Double Diamond, Product Life Cycle, Stage-Gate.
+- [[productplan-37-pm-frameworks]]: ProductPlan's prioritization guide and list of 37 frameworks across prioritization, agile, UX and other areas.
+- [[neal-cabage-21-pm-frameworks]]: Neal Cabage's list of 21 frameworks, including two of his own (3 Pillars of Product, Product Team Competencies).
+- [[atlassian-6-prioritization-frameworks]]: Atlassian's guide to RICE, Kano, MoSCoW, value vs effort, opportunity scoring and cost of delay, with pros and cons.
+- [[linkedin-10-pm-frameworks-post]]: A LinkedIn post listing 10 frameworks with one line each: 5 Whys, JTBD, AARRR, OKRs, the Mom Test, Fogg's model, HEART, Eisenhower, Kano/RICE/MoSCoW, first principles.
+- [[tempo-9-prioritization-frameworks]]: Tempo's guide to 9 prioritization frameworks with a comparison table of inputs, time and limits.
+- [[techreviewer-popular-pm-frameworks]]: A software-agency directory's blog post on PM frameworks; many descriptions are wrong, so treat it as low quality.
+- [[2023-05-16-hellopm-5-whys]]: HelloPM's guide to using 5 whys for product problems, sales requests and competitor research.
+- [[2023-05-17-hellopm-jobs-to-be-done]]: HelloPM's practical JTBD guide: job and circumstance, job steps and variables, job statements, and five uses for PMs.
+- [[2020-05-07-built-in-aarrr-metrics]]: Built In's history and critique of Dave McClure's AARRR metrics, with a growth lead's view on how they're used now.
+- [[2023-01-20-tim-herbig-okrs-in-product-management]]: Tim Herbig's guide to outcome-focused OKRs for product teams, linking them to strategy, roadmaps, discovery and Scrum.
+- [[2025-06-13-growth-engineering-fogg-behavior-model]]: A learning-tech vendor's explainer of the Fogg Behavior Model (B=MAP) with its motivators, ability factors and prompt types.
+- [[google-heart-framework-explainer]]: An explainer of Google's HEART metrics, with notes on when each metric misleads.
+- [[asana-eisenhower-matrix-guide]]: Asana's guide to the Eisenhower Matrix, with steps to set it up in Asana and tips to rebalance quadrants.
+- [[2025-07-04-contentsquare-prioritization-frameworks]]: Contentsquare's guide to four inputs for prioritization and four frameworks: RICE, MoSCoW, Kano and cost of delay.
+- [[2026-04-22-hellopm-first-principles]]: HelloPM's guide to first principles thinking for PMs, with recent AI case studies and when not to use it.
+- [[2021-04-26-jens-fabian-goetzmann-aspiring-pm-reading-list]]: Books and articles for people breaking into product management, with reasons for each.
+- [[2023-07-07-alex-craciun-platform-pm-books]]: Four books recommended for platform product managers, led by Team Topologies.
+- [[recommended-reading-for-product-owners]]: A short list of six books and one essay for product owners, each with the author's reason.
+- [[top-pm-books-newsletters-podcasts]]: A PM interview-prep site's list of 33 books plus about 30 newsletters and podcasts. Some descriptions are inaccurate.
+- [[pm-and-ux-books-list]]: A product and UX team's list of about 45 favourite books in 10 sections, heavy on UX research and design.
+- [[2024-amplitude-22-pm-books]]: Amplitude's list of 22 PM books in 7 categories, including one book Amplitude itself produced.
+- [[2026-11-20-visual-guide-pm-books]]: A flowchart image of 38 PM books arranged by question, from fundamentals to becoming an executive. The user also sent a text transcription.
+- [[2025-03-06-ry-sullivan-pm-reading-list]]: Ry Sullivan's PM reading list (March 2025), 27 books in 9 sections plus 6 essays, aimed at product thinking over process.
+- [[2026-01-07-ken-norton-best-pm-books]]: Ken Norton's list of 44 essential product management books (January 2026), with 9 top picks.
+- [[2026-11-24-research-digest-decisions]]: Research digest on decision making: decision processes, decision roles (RAPID, DACI, SPADE), decision rules, Type 1 and 2 decisions, evaluation tools and biases, from about 37 articles.
+- [[2026-11-24-research-digest-experiments]]: Research digest on product experiments: definitions, processes, hypothesis templates, test types, statistics, biases and decisions, from about 47 articles.
+- [[2026-11-24-research-digest-go-to-market]]: Research digest on go-to-market and launches: definitions, components, process sequences, motions, channels, buying center, rollout waves, positioning and GTM metrics, from about 16 articles.
+- [[2026-11-24-research-digest-goals]]: Research digest on goals and OKRs: goal checklists, goal theory, goal types and hierarchies, OKR writing, scoring and traps, from about 75 articles.
+- [[2026-11-24-research-digest-metrics]]: Research digest on success metrics: how to choose them, metric types, formulas, North Star, AARRR, HEART, gaming risks, from about 39 articles.
+- [[2026-11-24-research-digest-pricing]]: Research digest on pricing: strategies, models, value metric, willingness-to-pay methods and price changes, from about 40 articles.
+- [[2026-11-24-research-digest-problem-size]]: Research digest on problem framing and sizing: problem statement formats, root-cause methods, problem classifications, sizing dimensions, market sizing and estimation, from about 25 articles.
+- [[2026-11-24-research-digest-strategy]]: Research digest on product strategy: Perri's canvas, Pichler's vision board and framework, 7 Powers, Playing to Win, strategy types and review triggers, from about 31 articles.
+- [[2013-08-01-rob-fitzpatrick-the-mom-test]]: Full text of The Mom Test (Rob Fitzpatrick, v1.0, 2013), a how-to for customer conversations that produce facts and commitments.
+- [[2016-10-04-clayton-christensen-competing-against-luck]]: Full text of Competing Against Luck (Christensen, Hall, Dillon and Duncan, 2016), the book that defines Jobs to Be Done theory and how to build a company around it.
+- [[2015-06-01-dan-olsen-the-lean-product-playbook]]: Full text of The Lean Product Playbook (Dan Olsen, 2015), a step-by-step process for reaching product-market fit, from target customer to MVP tests, user testing and analytics.
+- [[2020-11-17-swamy-seetharaman-escaping-the-build-trap-summary]]: Swamy Seetharaman's long chapter-by-chapter summary of Escaping the Build Trap (Melissa Perri), used as a stand-in until the book itself is ingested.
+- [[bookey-escaping-the-build-trap-summary]]: Bookey's commercial chapter-by-chapter summary of Escaping the Build Trap, used for the book's chapter numbering and to fill gaps in the Medium summary.

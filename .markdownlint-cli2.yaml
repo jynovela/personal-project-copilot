@@ -1,0 +1,11 @@
+# Default Markdown lint config. Tailor per project.
+config:
+  default: true
+  MD013: false        # Line length: let editors wrap.
+  MD033:              # Inline HTML: allow comments and common tags only.
+    allowed_elements: [details, summary, br]
+  MD041: false        # First line heading: not required (frontmatter, CLAUDE.md).
+ignores:
+  - "raw/**"          # Sources are kept as given and never edited.
+  - "node_modules/**"
+  - ".git/**"
