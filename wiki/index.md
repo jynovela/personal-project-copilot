@@ -16,6 +16,8 @@ Every wiki page, by type. Format: `- [[file-name]]: one-line summary`.
 
 ## People
 
+- [[juan]]: solo builder who owns all seven of his personal projects
+
 ## Competitors
 
 ## Decisions

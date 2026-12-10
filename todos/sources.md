@@ -1,0 +1,47 @@
+# To-do sources
+
+Where the project-todos skill looks for what Juan has to do. One section
+per project. Edit this file when a project gets a new repo, tracker or
+status file. The skill reads only what is listed here.
+
+## SDLC agents
+
+- Repos: jynovela/agents
+- Tracker: none
+- Status files: none
+
+## Product copilot
+
+- Repos: jynovela/product-copilot, jynovela/personal-project-copilot
+- Tracker: none
+- Status files: none
+
+## Novel and manga translation business
+
+- Repos: jynovela/translation-engine
+- Tracker: none
+- Status files: none
+
+## Defensive driving course and business
+
+- Repos: jynovela/defensive_driving, jynovela/defensive-driving-web-platform
+- Tracker: Linear team Driving Course (DRI)
+- Status files: jynovela/defensive_driving docs/STATUS.md
+
+## Social media agent
+
+- Repos: jynovela/Social-Media
+- Tracker: none
+- Status files: jynovela/Social-Media posts/*/status.md
+
+## Foamy comfort gadgets
+
+- Repos: none
+- Tracker: none
+- Status files: none
+
+## AI consulting company
+
+- Repos: jynovela/ia-automatizada-mexico
+- Tracker: none
+- Status files: jynovela/ia-automatizada-mexico wiki/topics/open-questions.md

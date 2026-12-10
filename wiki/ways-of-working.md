@@ -6,23 +6,21 @@ last. When the person corrects you, add a line under Corrections.
 
 ## This copy
 
-- Company: {name}. Product: {name}.
-- Set up: {YYYY-MM-DD} by {name or role}.
+- Company: none, personal projects. Product: seven projects, each tracked as its own product (see `wiki/overview.md`).
+- Set up: 2026-12-10 by Juan.
 
 ## How I decide
 
-- {what I say yes and no to, e.g. "Research first, then one clear recommendation, not five options."}
+- 2026-12-10: Give recommendations with reasons.
 
 ## How to write for me
 
-- Tone: {tone}
-- Avoid: {words, phrases and styles to avoid}
-- Learned: {dated one-line rules the copilot adds, with your yes, after you
-  correct its writing}
+- 2026-12-10: Use the write-like-juan skill when it is available, then run the humanize check. Without it, the humanize check alone.
+- Learned: none yet.
 
 ## Formats I prefer
 
-- {document type}: {preferred shape}
+- None stated yet.
 
 ## Checkpoints
 
