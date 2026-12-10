@@ -10,3 +10,8 @@ name, as its workflow or skill says. Playbook changes go in
 - wiki/sources/2026-12-10-chat-project-list.md
 - wiki/sources/2026-12-10-chat-about-me.md
 - wiki/people/juan.md
+
+## [2026-12-10] record | Project list, stages unknown, focus on all projects
+- wiki/sources/2026-12-10-chat-stages-and-focus.md
+- wiki/overview.md
+- wiki/now.md

@@ -5,3 +5,4 @@ Every source page, in the order it was added. Format:
 read it whole. Every other page is listed in `index.md`.
 - [[2026-12-10-chat-project-list]]: Juan lists his seven personal projects; two are ongoing
 - [[2026-12-10-chat-about-me]]: Juan confirms he works alone on every project
+- [[2026-12-10-chat-stages-and-focus]]: Juan says his projects are at different stages and he is focusing on all of them
