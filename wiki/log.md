@@ -20,3 +20,6 @@ name, as its workflow or skill says. Playbook changes go in
 - wiki/sources/2026-12-10-chat-how-i-work.md
 - wiki/people/juan.md
 - wiki/ways-of-working.md
+
+## [2026-12-10] project-todos | first run: 2 now, 5 this week, 6 later
+- todos/todo.md

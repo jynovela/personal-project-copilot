@@ -78,6 +78,7 @@ read `playbook/playbook-index.md`, `wiki/source-index.md`, either log or
 | Asks to update the copilot to its latest version | `workflows/update.md` |
 | Asks to sync or refresh from a tool (CRM, tickets, analytics) | `skills/sync/SKILL.md` |
 | Asks what to do today, for their brief, or says done, add or drop for a task | `skills/morning-brief/SKILL.md` |
+| Asks for the to-do list across projects | `skills/project-todos/SKILL.md` |
 
 ## Core rules
 
