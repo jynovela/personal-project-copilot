@@ -3,3 +3,4 @@
 - [ ] Call Kia about the warranty
 - [ ] Ski pass photos
 - [ ] Ski rental
+- [ ] Set up finance payments
