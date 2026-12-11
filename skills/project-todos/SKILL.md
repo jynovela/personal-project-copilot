@@ -92,10 +92,14 @@ short reason, taken from the source. Don't invent a due date.
    Write `None` under an empty heading. Every line has a link to the pull
    request, issue or file it comes from; a `tasks.md` item links to
    `tasks.md`. Keep each line to one sentence.
-6. **Commit.** `git add todos/todo.md` and commit as
+6. **Check.** Run `python3 tools/check_todos.py`. It fails when an
+   unticked `tasks.md` line is missing from Now, This week or Later, or
+   was reworded. Fix `todos/todo.md` until it passes. Never commit a
+   list that fails it. **Output:** the check's last line.
+7. **Commit.** `git add todos/todo.md` and commit as
    `project-todos | <n> now, <n> this week, <n> later`. Push only when
    the person or the scheduled run asked.
-7. **Report:** open with the number of items per urgency and the Now
+8. **Report:** open with the number of items per urgency and the Now
    items in full, then:
 
    ```text

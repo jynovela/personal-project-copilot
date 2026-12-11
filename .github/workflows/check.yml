@@ -23,6 +23,8 @@ jobs:
         run: |
           python3 tools/test_lint_wiki.py
           python3 tools/test_guard_raw.py
+          python3 tools/test_check_todos.py
+          python3 tools/check_todos.py
       - name: Test the skill scripts
         run: |
           python3 skills/humanize-check/test_check.py

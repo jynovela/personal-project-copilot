@@ -1,0 +1,1 @@
+- [ ] [AI consulting] Create the list of companies based on the INEGI methodology
