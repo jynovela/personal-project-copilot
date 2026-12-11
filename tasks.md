@@ -5,3 +5,4 @@
 - [ ] Ski rental
 - [ ] Set up finance payments
 - [ ] Review the defensive driving wireframes
+- [ ] Test out built things (defensive driving)
