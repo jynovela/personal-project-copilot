@@ -68,7 +68,7 @@ The template, jynovela/product-copilot, doesn't have this bug. It has no project
 
 ## Still open
 
-- Merging [PR 2](https://github.com/jynovela/personal-project-copilot/pull/2). CI passed, and the merge is waiting on Juan's go-ahead.
+- [PR 2](https://github.com/jynovela/personal-project-copilot/pull/2) is merged, so the check runs in the daily run and in CI.
 - Tomorrow's 7:45 AM run should still list all twelve of Juan's tasks. Claude will check after it runs.
 
 ## Built from
