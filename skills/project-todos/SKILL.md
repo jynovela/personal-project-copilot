@@ -7,10 +7,16 @@ description: Pull what the person has to do from each project's repos, tracker a
 
 Builds one list of what the person has to do across their projects,
 ranked by urgency. It reads the places listed in `todos/sources.md` and
-rewrites `todos/todo.md` in full each run. It is separate from
-`tasks.md`, which holds only tasks the person added.
+rewrites `todos/todo.md` in full each run. Tasks the person adds by
+hand live in `tasks.md`, and each run copies them in, so they stay on
+the list until the person ticks them.
 
 ## Which items count
+
+Every unticked line in `tasks.md` (`- [ ]`). The person added it, so it
+always counts, and it stays until they tick it (`- [x]`) or delete the
+line. Use the `[<project>]` tag on the line, or `[Personal]` when it has
+none. Don't reword it.
 
 Something only the person can do, found in a listed source:
 
@@ -38,7 +44,9 @@ Work an agent will do next on its own is not a to-do. Leave it out.
 | This week | A pull request waiting on the person, an answer or file they owe that blocks a planned step, or due within 7 days |
 | Later | Everything else: backlog to review, open questions with no deadline, nice-to-haves |
 
-When two rules disagree, take the higher urgency. A status file can go
+A `tasks.md` line goes in This week, unless its `(due <date>)` puts it
+in Now, or the person moved it to another heading in `todo.md` by hand
+(keep their choice). When two rules disagree, take the higher urgency. A status file can go
 stale: if its own date is more than 7 days before today, cap its items
 at This week and add `(status file from <date>)` to each line. If a
 line doesn't say who has to act, add `(owner not named)`. Give each line one
@@ -46,7 +54,8 @@ short reason, taken from the source. Don't invent a due date.
 
 ## Steps
 
-1. **Read the sources.** Run `date +%F`. Read `todos/sources.md`. For
+1. **Read the sources.** Run `date +%F`. Read `tasks.md` and
+   `todos/sources.md`. For
    each repo, read open pull requests and open issues through the
    GitHub tools or `gh api`. For each status file, read the file from
    the repo's default branch. For each tracker, read open issues in the
@@ -57,7 +66,8 @@ short reason, taken from the source. Don't invent a due date.
    the count per project.
 3. **Rank.** Apply the urgency table. **Output:** the count per urgency.
 4. **Compare.** If `todos/todo.md` exists, list the items in it that are
-   no longer in any source. **Output:** that list, or "None".
+   no longer in any source. A `tasks.md` item counts as gone only when
+   it is ticked or deleted there. **Output:** that list, or "None".
 5. **Write `todos/todo.md`** in this shape, with today's date:
 
    ```text
@@ -80,7 +90,8 @@ short reason, taken from the source. Don't invent a due date.
    ```
 
    Write `None` under an empty heading. Every line has a link to the pull
-   request, issue or file it comes from. Keep each line to one sentence.
+   request, issue or file it comes from; a `tasks.md` item links to
+   `tasks.md`. Keep each line to one sentence.
 6. **Commit.** `git add todos/todo.md` and commit as
    `project-todos | <n> now, <n> this week, <n> later`. Push only when
    the person or the scheduled run asked.

@@ -4,6 +4,9 @@ Where the project-todos skill looks for what Juan has to do. One section
 per project. Edit this file when a project gets a new repo, tracker or
 status file. The skill reads only what is listed here.
 
+It also reads `tasks.md` at the repo root, where Juan's hand-added tasks
+live. Those stay on the list until he ticks or deletes them.
+
 ## SDLC agents
 
 - Repos: jynovela/agents

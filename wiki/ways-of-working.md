@@ -31,3 +31,4 @@ Where the copilot stops to ask before it writes. Tell it to change a line.
 ## Corrections
 
 - 2026-12-11: When I list to-do items, only add them to the list. Don't start the work.
+- 2026-12-11: Tasks I add by hand stay on the to-do list until I mark them done. The daily run must not drop them.

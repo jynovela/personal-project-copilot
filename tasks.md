@@ -1,12 +1,12 @@
-- [ ] Create the list of companies based on the INEGI methodology
-- [ ] Brainstorm services we can offer SMBs
-- [ ] Call Kia about the warranty
-- [ ] Ski pass photos
-- [ ] Ski rental
-- [ ] Set up finance payments
-- [ ] Review the defensive driving wireframes
-- [ ] Test out built things (defensive driving)
-- [ ] Follow up on creating the research agent in the agents thread
-- [ ] Set up the social media agent locally in Hermes
-- [ ] Scrape web novels for the translation project
-- [ ] Run the tests to decide how the translation pipeline will work
+- [ ] [AI consulting] Create the list of companies based on the INEGI methodology
+- [ ] [AI consulting] Brainstorm services we can offer SMBs
+- [ ] [Personal] Call Kia about the warranty
+- [ ] [Personal] Ski pass photos
+- [ ] [Personal] Ski rental
+- [ ] [Personal] Set up finance payments
+- [ ] [Defensive driving] Review the defensive driving wireframes
+- [ ] [Defensive driving] Test out built things
+- [ ] [SDLC agents] Follow up on creating the research agent in the agents thread
+- [ ] [Social media] Set up the social media agent locally in Hermes
+- [ ] [Translation] Scrape web novels for the translation project
+- [ ] [Translation] Run the tests to decide how the translation pipeline will work
