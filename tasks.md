@@ -4,3 +4,4 @@
 - [ ] Ski pass photos
 - [ ] Ski rental
 - [ ] Set up finance payments
+- [ ] Review the defensive driving wireframes
