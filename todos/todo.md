@@ -17,6 +17,7 @@ Updated 2026-12-11 from the sources in sources.md. Rewritten each run.
 - [AI consulting] Create the work-stream template: it blocks gate 4, the demo and the drafts (owner not named) ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Create the list of companies based on the INEGI methodology: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [AI consulting] Brainstorm services we can offer SMBs: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
+- [Personal] Call Kia about the warranty: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 
 ## Later
 
