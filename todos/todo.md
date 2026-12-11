@@ -19,6 +19,7 @@ Updated 2026-12-11 from the sources in sources.md. Rewritten each run.
 - [AI consulting] Brainstorm services we can offer SMBs: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Personal] Call Kia about the warranty: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Personal] Ski pass photos: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
+- [Personal] Ski rental: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 
 ## Later
 
