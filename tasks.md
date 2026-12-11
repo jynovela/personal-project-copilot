@@ -1,3 +1,4 @@
 - [ ] Create the list of companies based on the INEGI methodology
 - [ ] Brainstorm services we can offer SMBs
 - [ ] Call Kia about the warranty
+- [ ] Ski pass photos
