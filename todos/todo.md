@@ -15,6 +15,7 @@ Updated 2026-12-11 from the sources in sources.md. Rewritten each run.
 - [Defensive driving] Ask TDLR the 12 questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
 - [AI consulting] Create the work-stream template: it blocks gate 4, the demo and the drafts (owner not named) ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
+- [AI consulting] Create the list of companies based on the INEGI methodology: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 
 ## Later
 
