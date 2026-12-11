@@ -1,3 +1,10 @@
+---
+type: document
+doc_type: postmortem
+date: 2026-12-11
+status: draft
+---
+
 # Postmortem of the to-do erase bug
 
 December 11, 2026. Blameless. Times are Central.
@@ -63,3 +70,7 @@ The template, jynovela/product-copilot, doesn't have this bug. It has no project
 
 - Merging [PR 2](https://github.com/jynovela/personal-project-copilot/pull/2). CI passed, and the merge is waiting on Juan's go-ahead.
 - Tomorrow's 7:45 AM run should still list all twelve of Juan's tasks. Claude will check after it runs.
+
+## Built from
+
+- none, written from git history of tasks.md, todos/ and skills/project-todos, the daily run's prompt, and the chat thread of 2026-12-11
