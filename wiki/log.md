@@ -35,3 +35,9 @@ name, as its workflow or skill says. Playbook changes go in
 ## [2026-12-11] project-todos | 2 now, 6 this week, 6 later
 
 - todos/todo.md
+
+## [2026-12-11] project-todos | regression check so hand-added tasks stay on the list
+
+- todos/todo.md
+- skills/project-todos/SKILL.md
+- tools/check_todos.py

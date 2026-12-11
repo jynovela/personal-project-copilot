@@ -21,7 +21,7 @@ Updated 2026-12-11 from the sources in sources.md. Rewritten each run.
 - [Personal] Ski pass photos: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Personal] Ski rental: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Personal] Set up finance payments: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
-- [Defensive driving] Review the wireframes: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
+- [Defensive driving] Review the defensive driving wireframes: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Defensive driving] Test out built things: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [SDLC agents] Follow up on creating the research agent in the agents thread: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Social media] Set up the social media agent locally in Hermes: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
