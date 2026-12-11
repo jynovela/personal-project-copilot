@@ -9,3 +9,4 @@
 - [ ] Follow up on creating the research agent in the agents thread
 - [ ] Set up the social media agent locally in Hermes
 - [ ] Scrape web novels for the translation project
+- [ ] Run the tests to decide how the translation pipeline will work
