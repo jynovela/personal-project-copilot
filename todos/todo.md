@@ -25,6 +25,7 @@ Updated 2026-12-11 from the sources in sources.md. Rewritten each run.
 - [Defensive driving] Test out built things: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [SDLC agents] Follow up on creating the research agent in the agents thread: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Social media] Set up the social media agent locally in Hermes: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
+- [Translation] Scrape web novels for the translation project: you added this yourself on 2026-12-11 ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 
 ## Later
 
