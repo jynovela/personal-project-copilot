@@ -30,4 +30,4 @@ Where the copilot stops to ask before it writes. Tell it to change a line.
 
 ## Corrections
 
-- None yet.
+- 2026-12-11: When I list to-do items, only add them to the list. Don't start the work.
