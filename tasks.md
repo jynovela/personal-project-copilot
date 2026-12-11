@@ -7,3 +7,4 @@
 - [ ] Review the defensive driving wireframes
 - [ ] Test out built things (defensive driving)
 - [ ] Follow up on creating the research agent in the agents thread
+- [ ] Set up the social media agent locally in Hermes
