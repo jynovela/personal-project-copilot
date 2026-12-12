@@ -66,10 +66,10 @@ Both outputs are saved as fixtures in `tools/fixtures/todos/`.
 
 The template, jynovela/product-copilot, doesn't have this bug. It has no project-todos skill. That skill exists only in Juan's copy. The template's morning brief keeps tasks in `tasks.md` and writes briefs to `daily/`, which nobody edits by hand. The risk comes back if project-todos is moved into the template without the fix. That case is filed as [product-copilot issue 46](https://github.com/jynovela/product-copilot/issues/46), with a fix spec and an acceptance check.
 
-## Still open
+## Follow-up
 
 - [PR 2](https://github.com/jynovela/personal-project-copilot/pull/2) is merged, so the check runs in the daily run and in CI.
-- Tomorrow's 7:45 AM run should still list all twelve of Juan's tasks. Claude will check after it runs.
+- Confirmed on December 12. The 7:45 AM run kept all 13 hand-added tasks (the 12 from this incident plus one added that night) with their exact wording, nothing went to Cleared, and the check and CI passed (commit aebca8b).
 
 ## Built from
 
