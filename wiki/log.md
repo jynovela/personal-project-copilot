@@ -41,3 +41,7 @@ name, as its workflow or skill says. Playbook changes go in
 - todos/todo.md
 - skills/project-todos/SKILL.md
 - tools/check_todos.py
+
+## [2026-12-12] project-todos | 2 now, 22 this week, 7 later
+
+- todos/todo.md
