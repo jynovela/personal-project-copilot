@@ -10,3 +10,4 @@
 - [ ] [Social media] Set up the social media agent locally in Hermes
 - [ ] [Translation] Scrape web novels for the translation project
 - [ ] [Translation] Run the tests to decide how the translation pipeline will work
+- [ ] [Personal] Book hotels for the drive to Arizona
