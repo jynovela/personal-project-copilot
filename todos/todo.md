@@ -1,6 +1,6 @@
 # To-do
 
-Updated 2026-12-12 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-13 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
@@ -10,10 +10,8 @@ Updated 2026-12-12 from the sources in sources.md. Rewritten each run.
 ## This week
 
 - [Defensive driving] Review and merge the npm minor and patch updates, after main is green: open since 2026-12-07 ([PR 10](https://github.com/jynovela/defensive-driving-web-platform/pull/10))
-- [Social media] Review and merge the triage of 20 story cards, 19 ready and 1 parked: open since 2026-12-10 ([PR 29](https://github.com/jynovela/Social-Media/pull/29))
-- [Social media] Review and merge the story card about the to-do erase bug: open since 2026-12-11 ([PR 30](https://github.com/jynovela/Social-Media/pull/30))
-- [SDLC agents] Review and merge the experiment-plan skill that runs the Rigor-Agent loop: open since 2026-12-11 ([PR 99](https://github.com/jynovela/agents/pull/99))
-- [Product copilot] Review and merge the rule that keeps hand-added tasks out of generated files: open since 2026-12-11 ([PR 47](https://github.com/jynovela/product-copilot/pull/47))
+- [Translation] Review and merge the report of the rerun with cleaned terms files: open since 2026-12-12 ([PR 31](https://github.com/jynovela/translation-engine/pull/31))
+- [Social media] Review and merge the story card about the brutal-reviewer prompt becoming a guarded critic loop: open since 2026-12-12 ([PR 31](https://github.com/jynovela/Social-Media/pull/31))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Ask TDLR the questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
@@ -44,8 +42,11 @@ Updated 2026-12-12 from the sources in sources.md. Rewritten each run.
 
 ## Cleared since last run
 
-None.
+- [Social media] Triage of 20 story cards (PR 29, merged)
+- [Social media] Story card about the to-do erase bug (PR 30, merged)
+- [SDLC agents] Experiment-plan skill for the Rigor-Agent loop (PR 99, merged)
+- [Product copilot] Rule that keeps hand-added tasks out of generated files (PR 47, merged)
 
 ## Couldn't read
 
-None. Translation has nothing open. Foamy comfort gadgets has no sources yet.
+None. Foamy comfort gadgets has no sources yet.
