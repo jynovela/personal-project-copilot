@@ -1,6 +1,6 @@
 # To-do
 
-Updated 2026-12-15 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-16 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
@@ -10,9 +10,8 @@ Updated 2026-12-15 from the sources in sources.md. Rewritten each run.
 ## This week
 
 - [Defensive driving] Review and merge the npm minor and patch updates (7 packages), after main is green: open since 2026-12-14 and replaces PR 10 ([PR 11](https://github.com/jynovela/defensive-driving-web-platform/pull/11))
-- [Translation] Review and merge the report on the retry, temperature and genders tests: open since 2026-12-15 ([PR 41](https://github.com/jynovela/translation-engine/pull/41))
-- [AI consulting] Review and merge the site check fix that runs fewer checks at once and retries failed connections: open since 2026-12-15, after 43% of the first shard came back with no connection ([PR 13](https://github.com/jynovela/ia-automatizada-mexico/pull/13))
-- [Social media] Review and merge the story card about the 10x faster site checker: open since 2026-12-15 ([PR 38](https://github.com/jynovela/Social-Media/pull/38))
+- [Translation] Review and merge the index of the six results reports: open since 2026-12-16 ([PR 45](https://github.com/jynovela/translation-engine/pull/45))
+- [AI consulting] Review and merge the site check fix that stops detect.py crashing on an empty JSON file: open since 2026-12-16, after the overnight run crashed on one ([PR 17](https://github.com/jynovela/ia-automatizada-mexico/pull/17))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Ask TDLR the questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
@@ -43,7 +42,9 @@ Updated 2026-12-15 from the sources in sources.md. Rewritten each run.
 
 ## Cleared since last run
 
-- [Translation] Fix for the seed loop in the COMET run sheet (PR 37, merged)
+- [Translation] Report on the retry, temperature and genders tests (PR 41, merged)
+- [AI consulting] Site check fix with fewer checks at once and retries (PR 13, merged)
+- [Social media] Story card about the 10x faster site checker (PR 38, merged)
 
 ## Couldn't read
 
