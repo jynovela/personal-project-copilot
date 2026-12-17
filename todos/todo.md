@@ -1,6 +1,6 @@
 # To-do
 
-Updated 2026-12-16 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-17 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
@@ -10,12 +10,11 @@ Updated 2026-12-16 from the sources in sources.md. Rewritten each run.
 ## This week
 
 - [Defensive driving] Review and merge the npm minor and patch updates (7 packages), after main is green: open since 2026-12-14 and replaces PR 10 ([PR 11](https://github.com/jynovela/defensive-driving-web-platform/pull/11))
-- [Translation] Review and merge the index of the six results reports: open since 2026-12-16 ([PR 45](https://github.com/jynovela/translation-engine/pull/45))
-- [AI consulting] Review and merge the site check fix that stops detect.py crashing on an empty JSON file: open since 2026-12-16, after the overnight run crashed on one ([PR 17](https://github.com/jynovela/ia-automatizada-mexico/pull/17))
+- [SDLC agents] Review and merge the note that Claude project threads skip .claude/settings.json hooks: open since 2026-12-17, from finding 4 of the web-platform token and speed report ([PR 106](https://github.com/jynovela/agents/pull/106))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Ask TDLR the questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jynovela/defensive_driving/blob/main/docs/STATUS.md))
-- [AI consulting] Create the work-stream template: it blocks gate 4, the demo and the drafts (owner not named) ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
+- [AI consulting] Pick the offers and agree the work-stream template: gate 4, the demo and the drafts stay blocked until the founders do and the test run passes ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Create the list of companies based on the INEGI methodology: you added this yourself ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [AI consulting] Brainstorm services we can offer SMBs: you added this yourself ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
 - [Personal] Call Kia about the warranty: you added this yourself ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
@@ -42,9 +41,8 @@ Updated 2026-12-16 from the sources in sources.md. Rewritten each run.
 
 ## Cleared since last run
 
-- [Translation] Report on the retry, temperature and genders tests (PR 41, merged)
-- [AI consulting] Site check fix with fewer checks at once and retries (PR 13, merged)
-- [Social media] Story card about the 10x faster site checker (PR 38, merged)
+- [Translation] Index of the six results reports (PR 45, merged)
+- [AI consulting] Site check fix for the empty JSON crash (PR 17, merged)
 
 ## Couldn't read
 
