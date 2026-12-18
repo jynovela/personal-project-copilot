@@ -1,6 +1,6 @@
 # To-do
 
-Updated 2026-12-17 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-18 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
@@ -41,8 +41,7 @@ Updated 2026-12-17 from the sources in sources.md. Rewritten each run.
 
 ## Cleared since last run
 
-- [Translation] Index of the six results reports (PR 45, merged)
-- [AI consulting] Site check fix for the empty JSON crash (PR 17, merged)
+None
 
 ## Couldn't read
 
