@@ -27,9 +27,9 @@ live. Those stay on the list until he ticks or deletes them.
 
 ## Defensive driving course and business
 
-- Repos: jynovela/defensive_driving, jynovela/defensive-driving-web-platform
+- Repos: jypasodriving/defensive_driving, jypasodriving/defensive-driving-web-platform
 - Tracker: Linear team Driving Course (DRI)
-- Status files: jynovela/defensive_driving docs/STATUS.md
+- Status files: jypasodriving/defensive_driving docs/STATUS.md
 
 ## Social media agent
 
