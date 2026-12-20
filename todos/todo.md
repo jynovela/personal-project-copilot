@@ -1,13 +1,18 @@
 # To-do
 
-Updated 2026-12-19 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-20 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
-None
+- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-20 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
+- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
 
 ## This week
 
+- [SDLC agents] Review and merge the secret check fix for paths that start with a slash: open pull request waiting on you ([PR 108](https://github.com/jynovela/agents/pull/108))
+- [SDLC agents] Review and merge the secret check fix for Django migration names: open pull request waiting on you ([PR 109](https://github.com/jynovela/agents/pull/109))
+- [Defensive driving] Review the Dependabot bump of 9 npm packages: open pull request waiting on you, and main is red ([PR 12](https://github.com/jypasodriving/defensive-driving-web-platform/pull/12))
+- [Social media] Review the story card about the read bug that dropped about 3,600 company sites: open pull request waiting on you ([PR 42](https://github.com/jynovela/Social-Media/pull/42))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Ask TDLR the questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
@@ -38,9 +43,8 @@ None
 
 ## Cleared since last run
 
-- [SDLC agents] Review and merge the note that Claude project threads skip .claude/settings.json hooks : no longer open ([PR 106](https://github.com/jynovela/agents/pull/106))
+None
 
 ## Couldn't read
 
-- jynovela/defensive-driving-web-platform and jynovela/defensive_driving pull requests and issues: both repos moved to the jypasodriving account, and this run could not attach the new names, so issues 8 and 9 (main failing) and PR 11 from the last run are unchecked, not cleared. sources.md now names the new owner, so the next run should read them.
 - Foamy comfort gadgets has no sources yet.
