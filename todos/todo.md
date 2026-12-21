@@ -1,18 +1,22 @@
 # To-do
 
-Updated 2026-12-20 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-21 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
-- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-20 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
-- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
+- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-21 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
+- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-18, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
 
 ## This week
 
-- [SDLC agents] Review and merge the secret check fix for paths that start with a slash: open pull request waiting on you ([PR 108](https://github.com/jynovela/agents/pull/108))
-- [SDLC agents] Review and merge the secret check fix for Django migration names: open pull request waiting on you ([PR 109](https://github.com/jynovela/agents/pull/109))
 - [Defensive driving] Review the Dependabot bump of 9 npm packages: open pull request waiting on you, and main is red ([PR 12](https://github.com/jypasodriving/defensive-driving-web-platform/pull/12))
-- [Social media] Review the story card about the read bug that dropped about 3,600 company sites: open pull request waiting on you ([PR 42](https://github.com/jynovela/Social-Media/pull/42))
+- [Social media] Review the story card about parallel tickets picking the same migration number: open pull request waiting on you ([PR 43](https://github.com/jynovela/Social-Media/pull/43))
+- [Social media] Review the story card about the secret check blocking an API path and a migration name: open pull request waiting on you ([PR 44](https://github.com/jynovela/Social-Media/pull/44))
+- [Social media] Review the story card about open questions going to you before tickets start: open pull request waiting on you ([PR 45](https://github.com/jynovela/Social-Media/pull/45))
+- [Social media] Review the story card about 80 checks at once losing 216 of 500 sites: open pull request waiting on you ([PR 46](https://github.com/jynovela/Social-Media/pull/46))
+- [Social media] Review the story card about the 200-firm audit where 23% of passing companies were not targets: open pull request waiting on you ([PR 47](https://github.com/jynovela/Social-Media/pull/47))
+- [Social media] Review the story card about replaying 10 tickets through two agents instead of six: open pull request waiting on you ([PR 48](https://github.com/jynovela/Social-Media/pull/48))
+- [Social media] Review the story card about the blind audit that found students reading about 5 minutes too long: open pull request waiting on you ([PR 49](https://github.com/jynovela/Social-Media/pull/49))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Ask TDLR the questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
@@ -43,7 +47,9 @@ Updated 2026-12-20 from the sources in sources.md. Rewritten each run.
 
 ## Cleared since last run
 
-None
+- [SDLC agents] Review and merge the secret check fix for paths that start with a slash (PR 108)
+- [SDLC agents] Review and merge the secret check fix for Django migration names (PR 109)
+- [Social media] Review the story card about the read bug that dropped about 3,600 company sites (PR 42)
 
 ## Couldn't read
 
