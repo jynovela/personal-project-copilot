@@ -1,10 +1,10 @@
 # To-do
 
-Updated 2026-12-22 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-23 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
-- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-22 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
+- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-23 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
 - [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-18, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
 - [SDLC agents] Fix the failing ci run on main: it failed on the evening of 2026-12-21 (Central) after PR 111 merged, in the step that checks each test runner's output ([run](https://github.com/jynovela/agents/actions/runs/50965896392))
 
