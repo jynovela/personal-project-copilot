@@ -1,16 +1,17 @@
 # To-do
 
-Updated 2026-12-24 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-25 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
-- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-24 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
-- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-24, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
+- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-25 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
+- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-25, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
+- [Defensive driving] Add the missing GitHub Actions secrets for the nightly backup: both runs on 2026-12-25 failed because BACKUP_DATABASE_URL is not set, and the failure email also failed because RESEND_API_KEY is not set ([backup run](https://github.com/jypasodriving/defensive-driving-web-platform/actions/runs/51758176379))
 
 ## This week
 
-- [Defensive driving] Review the Dependabot bump of 9 npm packages: open pull request waiting on you, and main is red ([PR 12](https://github.com/jypasodriving/defensive-driving-web-platform/pull/12))
-- [Defensive driving] Review the plan change that keeps backups 90 days only: open pull request waiting on you, and it writes your DRI-129 decision into the docs ([PR 12](https://github.com/jypasodriving/defensive_driving/pull/12))
+- [Defensive driving] Review the Dependabot bump of 12 npm packages: open pull request waiting on you, and main is red ([PR 13](https://github.com/jypasodriving/defensive-driving-web-platform/pull/13))
+- [Translation] Review the script that sends finished chapters to FaroNovel as drafts: open pull request waiting on you ([PR 48](https://github.com/jynovela/translation-engine/pull/48))
 - [Social media] Review the story card about replaying 10 tickets through two agents instead of six: open pull request waiting on you ([PR 48](https://github.com/jynovela/Social-Media/pull/48))
 - [Social media] Review the story card about the blind audit that found students reading about 5 minutes too long: open pull request waiting on you ([PR 49](https://github.com/jynovela/Social-Media/pull/49))
 - [Social media] Review the story card about the AI reviewer that blocked a page promising an email no code sends: open pull request waiting on you ([PR 51](https://github.com/jynovela/Social-Media/pull/51))
@@ -39,18 +40,14 @@ Updated 2026-12-24 from the sources in sources.md. Rewritten each run.
 - [AI consulting] Decide who makes the test calls ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Choose whether a demo link or a screenshot or video goes first, to be tested ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [Defensive driving] Confirm the provisional rows in REGULATORY.md against the official text before launch (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
-- [Defensive driving] 18 stories sit in Todo and 3 in Backlog in Linear for the build, so review the order when you next plan ([Linear team Driving Course](https://linear.app/driving-course))
-- [Defensive driving] Delete the throwaway test issue DRI-123 ([Linear DRI-123](https://linear.app/driving-course/issue/DRI-123))
+- [Defensive driving] 16 stories sit in Todo and 6 in Backlog in Linear for the build, so review the order when you next plan ([Linear team Driving Course](https://linear.app/driving-course))
 - [Product copilot] Decide whether to port project-todos to the template: the issue stays open as the fix spec for that ([issue 46](https://github.com/jynovela/product-copilot/issues/46))
 
 ## Cleared since last run
 
-- [SDLC agents] Fix the failing ci run on main: ci passed on 2026-12-23
-- [Social media] Review the story card about parallel tickets picking the same migration number: PR 43 merged
-- [Social media] Review the story card about the secret check blocking an API path and a migration name: PR 44 merged
-- [Social media] Review the story card about open questions going to you before tickets start: PR 45 merged
-- [Social media] Review the story card about 80 checks at once losing 216 of 500 sites: PR 46 merged
-- [Social media] Review the story card about the 200-firm audit where 23% of passing companies were not targets: PR 47 merged
+- [Defensive driving] Review the Dependabot bump of 9 npm packages: PR 12 closed, replaced by PR 13
+- [Defensive driving] Review the plan change that keeps backups 90 days only: PR 12 merged
+- [Defensive driving] Delete the throwaway test issue DRI-123: canceled in Linear
 
 ## Couldn't read
 
