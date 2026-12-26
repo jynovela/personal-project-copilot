@@ -1,23 +1,20 @@
 # To-do
 
-Updated 2026-12-25 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-26 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
-- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-25 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
-- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-25, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
-- [Defensive driving] Add the missing GitHub Actions secrets for the nightly backup: both runs on 2026-12-25 failed because BACKUP_DATABASE_URL is not set, and the failure email also failed because RESEND_API_KEY is not set ([backup run](https://github.com/jypasodriving/defensive-driving-web-platform/actions/runs/51758176379))
+- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-26 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
+- [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-26, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
+- [Defensive driving] Add the missing GitHub Actions secrets for the nightly backup: the 2026-12-26 run failed because BACKUP_DATABASE_URL is not set, and the failure email also failed because RESEND_API_KEY is not set ([backup run](https://github.com/jypasodriving/defensive-driving-web-platform/actions/runs/51923169824))
 
 ## This week
 
-- [Defensive driving] Review the Dependabot bump of 12 npm packages: open pull request waiting on you, and main is red ([PR 13](https://github.com/jypasodriving/defensive-driving-web-platform/pull/13))
-- [Translation] Review the script that sends finished chapters to FaroNovel as drafts: open pull request waiting on you ([PR 48](https://github.com/jynovela/translation-engine/pull/48))
-- [Social media] Review the story card about replaying 10 tickets through two agents instead of six: open pull request waiting on you ([PR 48](https://github.com/jynovela/Social-Media/pull/48))
-- [Social media] Review the story card about the blind audit that found students reading about 5 minutes too long: open pull request waiting on you ([PR 49](https://github.com/jynovela/Social-Media/pull/49))
-- [Social media] Review the story card about the AI reviewer that blocked a page promising an email no code sends: open pull request waiting on you ([PR 51](https://github.com/jynovela/Social-Media/pull/51))
-- [Social media] Review the story card about parallel AI build threads beating each other to main: open pull request waiting on you ([PR 52](https://github.com/jynovela/Social-Media/pull/52))
+- [Defensive driving] Review the Dependabot bump of 12 npm packages: open pull request waiting on you, and its checks fail while main is red ([PR 13](https://github.com/jypasodriving/defensive-driving-web-platform/pull/13))
+- [Translation] Review the script that tags novels from their Chinese text, and its tags test: open pull request waiting on you ([PR 52](https://github.com/jynovela/translation-engine/pull/52))
+- [Social media] Review the story card about parallel agents writing migration dates the live database would have refused: open pull request waiting on you ([PR 53](https://github.com/jynovela/Social-Media/pull/53))
+- [Social media] Review the story card about four stacked tickets landing as one batch: open pull request waiting on you ([PR 54](https://github.com/jynovela/Social-Media/pull/54))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
-- [Defensive driving] Ask TDLR the questions in rule-research.md section 12: seven stories can't be finished until TDLR answers (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
 - [AI consulting] Pick the offers and agree the work-stream template: gate 4, the demo and the drafts stay blocked until the founders do and the test run passes ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Create the list of companies based on the INEGI methodology: you added this yourself ([tasks.md](https://github.com/jynovela/personal-project-copilot/blob/main/tasks.md))
@@ -39,15 +36,18 @@ Updated 2026-12-25 from the sources in sources.md. Rewritten each run.
 - [AI consulting] Get a one-hour lawyer check on the LFPDPPP and REPEP rules before any volume outreach ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Decide who makes the test calls ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
 - [AI consulting] Choose whether a demo link or a screenshot or video goes first, to be tested ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
+- [Defensive driving] Check whether the TDLR questions in rule-research.md section 12 still need asking: the seven stories they blocked are now Done or Canceled in Linear (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
 - [Defensive driving] Confirm the provisional rows in REGULATORY.md against the official text before launch (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
-- [Defensive driving] 16 stories sit in Todo and 6 in Backlog in Linear for the build, so review the order when you next plan ([Linear team Driving Course](https://linear.app/driving-course))
+- [Defensive driving] 7 stories sit in Todo and 1 in Backlog in Linear for the build, so review the order when you next plan ([Linear team Driving Course](https://linear.app/driving-course))
 - [Product copilot] Decide whether to port project-todos to the template: the issue stays open as the fix spec for that ([issue 46](https://github.com/jynovela/product-copilot/issues/46))
 
 ## Cleared since last run
 
-- [Defensive driving] Review the Dependabot bump of 9 npm packages: PR 12 closed, replaced by PR 13
-- [Defensive driving] Review the plan change that keeps backups 90 days only: PR 12 merged
-- [Defensive driving] Delete the throwaway test issue DRI-123: canceled in Linear
+- [Translation] Review the script that sends finished chapters to FaroNovel as drafts: PR 48 merged
+- [Social media] Review the story card about replaying 10 tickets through two agents instead of six: PR 48 merged
+- [Social media] Review the story card about the blind audit that found students reading about 5 minutes too long: PR 49 merged
+- [Social media] Review the story card about the AI reviewer that blocked a page promising an email no code sends: PR 51 merged
+- [Social media] Review the story card about parallel AI build threads beating each other to main: PR 52 merged
 
 ## Couldn't read
 
