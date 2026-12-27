@@ -1,19 +1,16 @@
 # To-do
 
-Updated 2026-12-26 from the sources in sources.md. Rewritten each run.
+Updated 2026-12-27 from the sources in sources.md. Rewritten each run.
 
 ## Now
 
-- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-26 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
+- [Defensive driving] Fix the failing nightly run on main: issue labeled red-main, and nightly failed again on 2026-12-27 ([issue 8](https://github.com/jypasodriving/defensive-driving-web-platform/issues/8))
 - [Defensive driving] Fix the failing ci run on main: issue labeled red-main, open since 2026-12-01, last failed on 2026-12-26, and it says to fix main before merging more work ([issue 9](https://github.com/jypasodriving/defensive-driving-web-platform/issues/9))
-- [Defensive driving] Add the missing GitHub Actions secrets for the nightly backup: the 2026-12-26 run failed because BACKUP_DATABASE_URL is not set, and the failure email also failed because RESEND_API_KEY is not set ([backup run](https://github.com/jypasodriving/defensive-driving-web-platform/actions/runs/51923169824))
+- [Defensive driving] Add the missing GitHub Actions secrets for the nightly backup: the 2026-12-27 run failed with seven empty (BACKUP_DATABASE_URL, BACKUP_ENCRYPTION_KEY, BACKUP_EMAIL_TO, EMAIL_FROM_ADDRESS, RESEND_API_KEY, SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY), so there was no backup and no failure email ([backup run](https://github.com/jypasodriving/defensive-driving-web-platform/actions/runs/52082920768))
 
 ## This week
 
 - [Defensive driving] Review the Dependabot bump of 12 npm packages: open pull request waiting on you, and its checks fail while main is red ([PR 13](https://github.com/jypasodriving/defensive-driving-web-platform/pull/13))
-- [Translation] Review the script that tags novels from their Chinese text, and its tags test: open pull request waiting on you ([PR 52](https://github.com/jynovela/translation-engine/pull/52))
-- [Social media] Review the story card about parallel agents writing migration dates the live database would have refused: open pull request waiting on you ([PR 53](https://github.com/jynovela/Social-Media/pull/53))
-- [Social media] Review the story card about four stacked tickets landing as one batch: open pull request waiting on you ([PR 54](https://github.com/jynovela/Social-Media/pull/54))
 - [Social media] Answer the open question on the intro post: it is a draft marked asked_juan ([status.md](https://github.com/jynovela/Social-Media/blob/main/posts/2026-12-08-intro/status.md))
 - [Defensive driving] Provide the brand name, domain, support email, business address, video files and video question banks: listed as not yet provided (status file from 2026-11-26) ([STATUS.md](https://github.com/jypasodriving/defensive_driving/blob/main/docs/STATUS.md))
 - [AI consulting] Pick the offers and agree the work-stream template: gate 4, the demo and the drafts stay blocked until the founders do and the test run passes ([open-questions.md](https://github.com/jynovela/ia-automatizada-mexico/blob/main/wiki/topics/open-questions.md))
@@ -43,11 +40,9 @@ Updated 2026-12-26 from the sources in sources.md. Rewritten each run.
 
 ## Cleared since last run
 
-- [Translation] Review the script that sends finished chapters to FaroNovel as drafts: PR 48 merged
-- [Social media] Review the story card about replaying 10 tickets through two agents instead of six: PR 48 merged
-- [Social media] Review the story card about the blind audit that found students reading about 5 minutes too long: PR 49 merged
-- [Social media] Review the story card about the AI reviewer that blocked a page promising an email no code sends: PR 51 merged
-- [Social media] Review the story card about parallel AI build threads beating each other to main: PR 52 merged
+- [Translation] Review the script that tags novels from their Chinese text, and its tags test: PR 52 merged
+- [Social media] Review the story card about parallel agents writing migration dates the live database would have refused: PR 53 merged
+- [Social media] Review the story card about four stacked tickets landing as one batch: PR 54 merged
 
 ## Couldn't read
 

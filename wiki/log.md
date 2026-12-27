@@ -102,3 +102,7 @@ name, as its workflow or skill says. Playbook changes go in
 ## [2026-12-26] project-todos | 3 now, 20 this week, 7 later
 
 - todos/todo.md
+
+## [2026-12-27] project-todos | 3 now, 17 this week, 7 later
+
+- todos/todo.md
